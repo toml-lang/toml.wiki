@@ -147,6 +147,7 @@ Editor support
 - Atom - https://github.com/atom/language-toml
 - Emacs (@dryman) - https://github.com/dryman/toml-mode.el
 - GEdit (GtkSourceView) - https://github.com/liv-dumea/toml.lang
+- IntelliJ Family - https://plugins.jetbrains.com/plugin/8195-toml
 - jEdit (@djspiewak) - https://github.com/djspiewak/jedit-modes , toml.xml
 - Notepad++ (@fireforge) - https://github.com/fireforge/toml-notepadplusplus
 - Sublime Text 2 & 3 (@Gakai) - https://github.com/Gakai/sublime_toml_highlighting
