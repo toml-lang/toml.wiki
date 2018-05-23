@@ -112,6 +112,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Java - https://github.com/asafh/jtoml
 - Java w/ ANTLR (@MatthiasSchuetz) - https://github.com/mschuetz/toml
 - JavaScript: node.js/browser (@alexanderbeletsky) - https://github.com/alexanderbeletsky/toml-js (npm browser amd)
+- JavaScript: node.js/browser (@Jonarod) - https://github.com/Jonarod/markty-TOML
 - Literate CoffeeScript (@JonathanAbrams) - https://github.com/JonAbrams/tomljs
 - Objective C (@mneorr) - https://github.com/mneorr/toml-objc.git
 - Objective-C (@SteveStreza) - https://github.com/amazingsyco/TOML
