@@ -23,7 +23,7 @@ Projects using TOML
 - [MCPhoton](http://mcphoton.org/) - Multi-threaded Java minecraft server.
 - [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
 - [pip](https://github.com/pypa/pip) - The PyPA recommended tool for installing Python packages.
-- [pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
+- [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
 
 
