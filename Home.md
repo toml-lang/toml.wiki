@@ -65,6 +65,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Perl 6 (@atweiden) - https://github.com/atweiden/config-toml
 - PHP (@yosymfony) - https://github.com/yosymfony/toml
 - PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
+- PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
 - Python (@uiri) - https://github.com/uiri/toml
 - R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
