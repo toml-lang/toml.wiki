@@ -41,7 +41,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
-- C++ (@ToruNiina) - https://github.com/ToruNiina/TOMLParser
+- C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
 - Dart (@just95) - https://github.com/just95/toml.dart
