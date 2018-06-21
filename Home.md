@@ -56,6 +56,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/TOML-javalib
 - JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
+- JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/toml-j0.4
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
