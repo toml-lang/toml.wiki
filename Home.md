@@ -61,6 +61,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
+- MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - OCaml (@mackwic) https://github.com/mackwic/to.ml
 - Perl 5 (@karupanerura)- https://github.com/karupanerura/TOML-Parser
