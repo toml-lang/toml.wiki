@@ -71,6 +71,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
 - Python (@uiri) - https://github.com/uiri/toml
+- Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
