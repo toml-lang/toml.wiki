@@ -20,11 +20,11 @@ Projects using TOML
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
 - [Hugo](http://gohugo.io/) - Static site generator in Go.
 - [InfluxDB](http://influxdb.com/) - Distributed time series database.
-- [MCPhoton](http://mcphoton.org/) - Multi-threaded Java minecraft server.
 - [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
 - [pip](https://github.com/pypa/pip) - The PyPA recommended tool for installing Python packages.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
+- [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
 
 
 Implementations
