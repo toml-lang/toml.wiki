@@ -30,7 +30,12 @@ Projects using TOML
 Implementations
 ---------------
 
-If you have an implementation, add it to this list! Please note the version tag that your parser supports in your Readme.
+If you have an implementation, add it to this list! Please note the version tag that your parser supports in your README.
+
+### v0.5.0 compliant
+
+<!-- Remove this and the following line once there are compliant implementations. If you find some discrepancy in the specification during implementation, please do file an issue. :) -->
+None (yet!)
 
 ### v0.4.0 compliant
 
