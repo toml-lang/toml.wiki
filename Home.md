@@ -34,8 +34,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.5.0 compliant
 
-<!-- Remove this and the following line once there are compliant implementations. If you find some discrepancy in the specification during implementation, please do file an issue. :) -->
-None (yet!)
+- Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 
 ### v0.4.0 compliant
 
@@ -58,7 +57,6 @@ None (yet!)
 - Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
 - Haskell (@cies) - https://github.com/cies/htoml
 - Java (@mwanji) - https://github.com/mwanji/toml4j
-- Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/TOML-javalib
 - JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
 - JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
