@@ -165,7 +165,7 @@ Editor support
 - Vim (@cespare) - https://github.com/cespare/vim-toml
 - Visual Studio Code - https://marketplace.visualstudio.com/items?itemName=be5invis.toml
 
-Encoder
+Encoders
 --------------
 
 - Dart (@just95) - https://github.com/just95/toml.dart
