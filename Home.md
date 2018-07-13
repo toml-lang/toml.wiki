@@ -23,6 +23,7 @@ Projects using TOML
 - [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
 - [pip](https://github.com/pypa/pip) - The PyPA recommended tool for installing Python packages.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
+- [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
 
