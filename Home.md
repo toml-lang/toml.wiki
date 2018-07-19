@@ -36,6 +36,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.5.0 compliant
 
+- C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 
 ### v0.4.0 compliant
@@ -48,7 +49,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
-- C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
 - Dart (@just95) - https://github.com/just95/toml.dart
