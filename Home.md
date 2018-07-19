@@ -38,6 +38,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
+- Python (@sdispater) - https://github.com/sdispater/tomlkit
 
 ### v0.4.0 compliant
 
