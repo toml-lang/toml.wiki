@@ -21,6 +21,7 @@ Projects using TOML
 - [Hugo](http://gohugo.io/) - Static site generator in Go.
 - [InfluxDB](http://influxdb.com/) - Distributed time series database.
 - [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
+- [Luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
 - [pip](https://github.com/pypa/pip) - The PyPA recommended tool for installing Python packages.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
