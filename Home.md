@@ -12,6 +12,7 @@ Projects using TOML
 -------------------
 
 - [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
+- [Bors-NG](https://github.com/bors-ng/bors-ng) - A merge bot for GitHub pull requests.
 - [Cargo](http://doc.crates.io/) - The Rust language's package manager.
 - [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
 - [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
