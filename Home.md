@@ -38,6 +38,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.5.0 compliant
 
+- C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Java (@ConsenSys) - https://github.com/ConsenSys/cava/tree/master/toml
@@ -53,7 +54,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
-- C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
