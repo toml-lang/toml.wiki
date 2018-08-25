@@ -46,6 +46,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
+- Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 
 ### v0.4.0 compliant
 
@@ -89,7 +90,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
-- Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
 
 ### v0.2.0 compliant
