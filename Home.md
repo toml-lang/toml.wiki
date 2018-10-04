@@ -46,6 +46,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
+- Python (@uiri) - https://github.com/uiri/toml
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 
 ### v0.4.0 compliant
@@ -82,7 +83,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
-- Python (@uiri) - https://github.com/uiri/toml
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
