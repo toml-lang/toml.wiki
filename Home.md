@@ -90,6 +90,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
+- Shell (@sclevine) - https://github.com/sclevine/yj
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
 
 ### v0.2.0 compliant
