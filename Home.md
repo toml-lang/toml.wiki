@@ -29,7 +29,7 @@ Projects using TOML
 - [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
-
+- [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
 
 Implementations
 ---------------
