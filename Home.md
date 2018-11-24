@@ -51,6 +51,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@uiri) - https://github.com/uiri/toml
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
+- Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 
 ### v0.4.0 compliant
 
