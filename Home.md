@@ -52,6 +52,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@uiri) - https://github.com/uiri/toml
+- Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 
@@ -90,7 +91,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
-- Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Shell (@sclevine) - https://github.com/sclevine/yj
@@ -171,7 +171,7 @@ Editor support
 - IntelliJ Family - https://plugins.jetbrains.com/plugin/8195-toml
 - jEdit (@djspiewak) - https://github.com/djspiewak/jedit-modes , toml.xml
 - Notepad++ (@fireforge) - https://github.com/fireforge/toml-notepadplusplus
-- Sublime Text 2 & 3 (@Gakai) - https://github.com/Gakai/sublime_toml_highlighting
+- Sublime Text 3 (@jasonwilliams) - https://github.com/jasonwilliams/sublime_toml_highlighting
 - Synwrite - http://uvviewsoft.com/synwrite/download.html ; call Options/ Addons manager/ Install
 - TextMate (@infininight) - https://github.com/textmate/toml.tmbundle
 - Vim (@cespare) - https://github.com/cespare/vim-toml
