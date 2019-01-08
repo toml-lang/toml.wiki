@@ -61,6 +61,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 - C (@ajwans) - https://github.com/ajwans/libtoml
 - C (@cktan) - https://github.com/cktan/tomlc99
+- C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
 - C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
