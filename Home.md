@@ -66,6 +66,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
+- Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
 - Dart (@just95) - https://github.com/just95/toml.dart
@@ -109,7 +110,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.1.0 compliant
 
-- Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Clojure (@manicolosi) - https://github.com/manicolosi/clojoml
 - Common Lisp (@pnathan) - https://github.com/pnathan/pp-toml
 - Emacs Lisp (@gongoZ) - https://github.com/gongo/emacs-toml
