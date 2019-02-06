@@ -159,6 +159,7 @@ Validators
 ----------
 
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml/tree/master/cmd/tomlv
+- Haskell (@vmchale) - https://github.com/vmchale/tomlcheck
 
 Language agnostic test suite for TOML decoders and encoders
 -----------------------------------------------------------
