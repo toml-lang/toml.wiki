@@ -58,6 +58,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@uiri) - https://github.com/uiri/toml
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
+- Swift (@dduan) - https://github.com/dduan/TOMLDeserializer
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 
 ### v0.4.0 compliant
