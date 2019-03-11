@@ -50,6 +50,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Java (@ConsenSys) - https://github.com/ConsenSys/cava/tree/master/toml
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
+- JavaScript (@lepzulnag) - https://www.npmjs.com/package/@ion-parser
 - JavaScript/TypeScirpt: Node.js (@LongTengDao) - https://GitHub.com/LongTengDao/j-toml/
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
