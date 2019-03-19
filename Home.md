@@ -85,6 +85,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
 - JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/toml-j0.4
+- JavaScript/TypeScirpt: Node.js (@LongTengDao) - https://GitHub.com/LongTengDao/j-toml/
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
