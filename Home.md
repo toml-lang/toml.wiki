@@ -44,6 +44,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
 - C#/.NET (@dezhidki) - https://github.com/dezhidki/Tommy
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
@@ -67,7 +68,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 - C (@ajwans) - https://github.com/ajwans/libtoml
 - C (@cktan) - https://github.com/cktan/tomlc99
-- C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
 - C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
@@ -204,3 +204,4 @@ Converters
 - remarshal (@dbohdan) - https://github.com/dbohdan/remarshal
 - yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
 - yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
+- Tomen (Toml/Xml) (@danielargent) - https://github.com/DanielArgent/Tomen
