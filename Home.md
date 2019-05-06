@@ -113,6 +113,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v0.2.0 compliant
 
 - Go (@achun) - https://github.com/achun/tom-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/CoffeeScript: node.js/browser (@redhotvengeance) - https://github.com/redhotvengeance/topl (topl npm package)
 - Julia (@pygy) - https://github.com/pygy/TOML.jl
 - PHP (@zidizei) - https://github.com/zidizei/toml-php
@@ -125,6 +126,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Emacs Lisp (@gongoZ) - https://github.com/gongo/emacs-toml
 - Haxe (@raincole) - https://github.com/raincole/haxetoml
 - Java (@johnlcox) - https://github.com/johnlcox/toml4j
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/CoffeeScript: node.js/browser (@ricardobeat) - https://github.com/ricardobeat/toml.js (npm install tomljs)
 - Python (@hit9) - https://github.com/hit9/toml.py
 
