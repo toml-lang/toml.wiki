@@ -49,7 +49,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
-- Java (@ConsenSys) - https://github.com/ConsenSys/cava/tree/master/toml
+- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/ion-parser
