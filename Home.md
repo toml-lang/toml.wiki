@@ -59,6 +59,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@uiri) - https://github.com/uiri/toml
+- R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
@@ -98,7 +99,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
-- R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
