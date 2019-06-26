@@ -27,6 +27,7 @@ Projects using TOML
 - [mq](https://github.com/noisytoot/mq) - A program that asks you maths questions, written in Perl 6.
 - [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
 - [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
+- [matterbridge](https://github.com/42wim/matterbridge) - A simple chat bridge between more than 10 protocols 
 - [pip](https://github.com/pypa/pip) - The PyPA recommended tool for installing Python packages.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
