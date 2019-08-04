@@ -79,6 +79,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Erlang - https://github.com/dozzie/toml
+- Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
 - Go (@naoina) - https://github.com/naoina/toml
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Go (@kezhuw) - https://github.com/kezhuw/toml
