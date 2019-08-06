@@ -32,6 +32,7 @@ Projects using TOML
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
 - [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
+- [Telegraf](https://github.com/influxdata/telegraf) - Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
 - [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
