@@ -28,7 +28,7 @@ Projects using TOML
 - [matterbridge](https://github.com/42wim/matterbridge) - A simple chat bridge between more than 10 protocols 
 - [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
 - [mq](https://github.com/noisytoot/mq) - A program that asks you maths questions, written in Perl 6.
-- [pip](https://github.com/pypa/pip) - The PyPA recommended tool for installing Python packages.
+- [pip](https://github.com/pypa/pip) - The Python package installer.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
 - [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
