@@ -11,6 +11,7 @@ Rules
 Projects using TOML
 -------------------
 
+- [Ballerina](https://ballerina.io/) - A programming language and platform (uses TOML files in its package manager and for its configuration API)
 - [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
 - [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
 - [Cargo](http://doc.crates.io) - The Rust language's package manager.
