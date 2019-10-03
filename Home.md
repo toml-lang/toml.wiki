@@ -56,7 +56,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
-- JavaScript (@lepzulnag) - https://www.npmjs.com/package/ion-parser
+- JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
