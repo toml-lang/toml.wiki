@@ -45,6 +45,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.5.0 compliant
 
+- C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
@@ -72,7 +73,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v0.4.0 compliant
 
 - C (@ajwans) - https://github.com/ajwans/libtoml
-- C (@cktan) - https://github.com/cktan/tomlc99
 - C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
