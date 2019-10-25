@@ -213,7 +213,9 @@ Encoders
 Converters
 ----------
 
+- jsontoml (@thompelletier) - https://github.com/pelletier/go-toml#tools
 - remarshal (@dbohdan) - https://github.com/dbohdan/remarshal
 - yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
 - yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
 - Tomen (Toml/Xml) (@danielargent) - https://github.com/DanielArgent/Tomen
+- tomljson (@thompelletier) - https://github.com/pelletier/go-toml#tools
