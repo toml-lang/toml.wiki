@@ -55,6 +55,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
+- Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
@@ -83,7 +84,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Erlang - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
 - Go (@naoina) - https://github.com/naoina/toml
-- Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Go (@kezhuw) - https://github.com/kezhuw/toml
 - Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
 - Haskell (@cies) - https://github.com/cies/htoml
