@@ -66,6 +66,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@uiri) - https://github.com/uiri/toml
 - R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
+- Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
