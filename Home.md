@@ -62,6 +62,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
+- Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
@@ -99,7 +100,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
-- Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - OCaml (@mackwic) https://github.com/mackwic/to.ml
 - Perl 5 (@karupanerura)- https://github.com/karupanerura/TOML-Parser
 - Perl 6 (@atweiden) - https://github.com/atweiden/config-toml
