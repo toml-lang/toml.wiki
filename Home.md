@@ -29,6 +29,7 @@ Projects using TOML
 - [matterbridge](https://github.com/42wim/matterbridge) - A simple chat bridge between more than 10 protocols 
 - [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
 - [mq](https://github.com/noisytoot/mq) - A program that asks you maths questions, written in Perl 6.
+- [Nano](https://github.com/nanocurrency/nano-node) - The Nano cryptocurrency uses TOML for [configuration](https://docs.nano.org/running-a-node/configuration/)
 - [pip](https://github.com/pypa/pip) - The Python package installer.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
