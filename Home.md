@@ -55,9 +55,9 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
-- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
+- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
