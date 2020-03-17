@@ -32,6 +32,7 @@ Projects using TOML
 - [Nano](https://github.com/nanocurrency/nano-node) - The Nano cryptocurrency uses TOML for [configuration](https://docs.nano.org/running-a-node/configuration/)
 - [pip](https://github.com/pypa/pip) - The Python package installer.
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
+- [Pkg](https://github.com/JuliaLang/Pkg.jl) - Package manager for the Julia language.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
 - [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
 - [Telegraf](https://github.com/influxdata/telegraf) - Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
