@@ -48,13 +48,13 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v1.0.0-rc.1 compliant
 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
+- C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 
 ### v0.5.0 compliant
 
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
-- C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
 - C#/.NET (@dezhidki) - https://github.com/dezhidki/Tommy
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
