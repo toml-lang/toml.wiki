@@ -66,7 +66,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
@@ -98,7 +98,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Haskell (@cies) - https://github.com/cies/htoml
 - Java (@mwanji) - https://github.com/mwanji/toml4j
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/TOML-javalib
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
 - JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/toml-j0.4
@@ -127,8 +127,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v0.2.0 compliant
 
 - Go (@achun) - https://github.com/achun/tom-toml
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/CoffeeScript: node.js/browser (@redhotvengeance) - https://github.com/redhotvengeance/topl (topl npm package)
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@pygy) - https://github.com/pygy/TOML.jl
 - PHP (@zidizei) - https://github.com/zidizei/toml-php
 - Racket (@greghendershott) - https://github.com/greghendershott/toml
@@ -140,8 +140,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Emacs Lisp (@gongoZ) - https://github.com/gongo/emacs-toml
 - Haxe (@raincole) - https://github.com/raincole/haxetoml
 - Java (@johnlcox) - https://github.com/johnlcox/toml4j
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/CoffeeScript: node.js/browser (@ricardobeat) - https://github.com/ricardobeat/toml.js (npm install tomljs)
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Python (@hit9) - https://github.com/hit9/toml.py
 
 ### Unknown (or pre-v0.1.0) compliance
