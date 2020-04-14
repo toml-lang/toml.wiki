@@ -122,7 +122,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.3.0 compliant
 
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.2.0 compliant
 
