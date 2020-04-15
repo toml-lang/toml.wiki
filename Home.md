@@ -49,6 +49,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- Python (@sdispater) - https://github.com/sdispater/tomlkit
 
 ### v0.5.0 compliant
 
@@ -71,7 +72,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
-- Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@uiri) - https://github.com/uiri/toml
 - R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
