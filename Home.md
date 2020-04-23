@@ -49,6 +49,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 
 ### v0.5.0 compliant
