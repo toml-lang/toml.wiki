@@ -49,6 +49,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 
@@ -64,7 +65,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
-- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
