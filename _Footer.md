@@ -1,0 +1,1 @@
+Web5G için destek olan herkese teşekkür ederim 
