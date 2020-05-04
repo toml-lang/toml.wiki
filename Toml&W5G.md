@@ -1,0 +1,1 @@
+Gitlab entegrasyonu toml w için ne ifade ediyor Github bunu karşılarken sıradaki yönlendirici hangisi olmalı 
