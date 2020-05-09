@@ -1,3 +1,5 @@
+Home
+====
 - [Rules](#rules)
 - [Projects using TOML](#projects-using-toml)
 - [Implementations](#implementations)
