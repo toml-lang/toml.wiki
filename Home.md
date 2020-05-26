@@ -208,6 +208,7 @@ Editor support
 - TextMate (@infininight) - https://github.com/textmate/toml.tmbundle
 - Vim (@cespare) - https://github.com/cespare/vim-toml
 - Visual Studio Code - https://marketplace.visualstudio.com/items?itemName=be5invis.toml
+- Visual Studio Code (@tamasfe) - https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml
 
 Encoders
 --------------
