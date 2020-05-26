@@ -50,10 +50,11 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Erlang (@filmor) - https://github.com/filmor/tomerl
-- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
+- Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
+- Rust (@tamasfe) - https://github.com/tamasfe/taplo
 
 ### v0.5.0 compliant
 
