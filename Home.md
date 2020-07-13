@@ -232,3 +232,7 @@ Converters
 - yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
 - Tomen (Toml/Xml) (@danielargent) - https://github.com/DanielArgent/Tomen
 - tomljson (@thompelletier) - https://github.com/pelletier/go-toml#tools
+
+Online Tools
+------------
+- toml online parser (@bobfang1992) - https://toml-parser.com
