@@ -205,6 +205,7 @@ Editor support
 - GEdit (GtkSourceView) - https://github.com/liv-dumea/toml.lang
 - IntelliJ Family - https://plugins.jetbrains.com/plugin/8195-toml
 - jEdit (@djspiewak) - https://github.com/djspiewak/jedit-modes , toml.xml
+- Kate - An editor that runs on Linux, Mac and Windows (https://kate-editor.org/)
 - Notepad++ (@fireforge) - https://github.com/fireforge/toml-notepadplusplus
 - Sublime Text 3 (@jasonwilliams) - https://github.com/jasonwilliams/sublime_toml_highlighting
 - Synwrite - http://uvviewsoft.com/synwrite/download.html ; call Options/ Addons manager/ Install
