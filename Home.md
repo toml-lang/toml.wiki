@@ -57,6 +57,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
+- Shell (@sclevine) - https://github.com/sclevine/yj
 
 ### v0.5.0 compliant
 
@@ -122,7 +123,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
-- Shell (@sclevine) - https://github.com/sclevine/yj
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
 
 ### v0.3.0 compliant
