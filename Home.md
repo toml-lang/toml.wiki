@@ -54,6 +54,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
+- Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
