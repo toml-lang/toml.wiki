@@ -48,6 +48,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v1.0.0-rc.1 compliant
 
+- C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Erlang (@filmor) - https://github.com/filmor/tomerl
@@ -62,7 +63,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.5.0 compliant
 
-- C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
