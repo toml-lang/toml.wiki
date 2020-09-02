@@ -114,12 +114,12 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
 - OCaml (@mackwic) https://github.com/mackwic/to.ml
-- Perl 5 (@karupanerura)- https://github.com/karupanerura/TOML-Parser
-- Perl 6 (@atweiden) - https://github.com/atweiden/config-toml
+- Perl (@karupanerura)- https://github.com/karupanerura/TOML-Parser
 - PHP (@yosymfony) - https://github.com/yosymfony/toml
 - PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
+- Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
