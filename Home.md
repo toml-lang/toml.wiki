@@ -40,6 +40,7 @@ Projects using TOML
 - [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
+- [yam](https://github.com/spapanik/yamk) - Yet Another Make
 
 Implementations
 ---------------
