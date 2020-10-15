@@ -12,7 +12,7 @@ Projects using TOML
 -------------------
 
 - [Ballerina](https://ballerina.io/) - A programming language and platform (uses TOML files in its package manager and for its configuration API)
-- [Black](https://black.readthedocs.io/en/stable/index.html) - "The uncompromising code formatter" for Python files. Uses `pyproject.toml` files for its project configuration.
+- [Black](https://black.readthedocs.io/en/stable/index.html) - "The uncompromising code formatter" for Python files. Uses TOML files for its project configuration, exclusively (unsurprising given the description).
 - [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
 - [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
 - [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
@@ -25,6 +25,7 @@ Projects using TOML
 - [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
 - [Hugo](http://gohugo.io/) - Static site generator in Go.
+- [isort](https://pypi.org/project/isort/) - "isort your imports so you don't have to." Organizes import statements in Python files. Can use TOML files for configuration options and profile selection, most notably so it doesn't conflict with [Black](https://black.readthedocs.io/en/stable/index.html) (another TOML user!).
 - [InfluxDB](http://influxdb.com/) - Distributed time series database.
 - [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
 - [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
