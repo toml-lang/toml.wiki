@@ -21,6 +21,7 @@ Projects using TOML
 - [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
 - [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
 - [dynaconf](https://github.com/rochacbruno/dynaconf) - Python configuration management (with Flask & Django support)
+- [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool 
 - [GitLab CI (Runner)](https://gitlab.com/gitlab-org/gitlab-runner) - The GitLab CI Multi Runner, written in Go.
 - [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
