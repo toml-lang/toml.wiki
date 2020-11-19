@@ -15,3 +15,5 @@ Home
 - [**Editor support**](#editor-support)
 - [**Encoders**](#encoders)
 - [**Converters**](#converters)
+- [**Online Tools**](#online-tools)
+- [**Formatters**](#formatters)
