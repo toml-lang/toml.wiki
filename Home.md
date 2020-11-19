@@ -199,6 +199,7 @@ Validators
 
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml/tree/master/cmd/tomlv
 - Haskell (@vmchale) - https://github.com/vmchale/tomlcheck
+- Taplo (@tamasfe) - https://taplo.tamasfe.dev
 
 Language agnostic test suite for TOML decoders and encoders
 -----------------------------------------------------------
@@ -246,3 +247,9 @@ Converters
 Online Tools
 ------------
 - toml online parser (@bobfang1992) - https://toml-parser.com
+- Taplo (@tamasfe) - https://taplo.tamasfe.dev (formatter)
+
+Formatters
+----------
+
+- Taplo (@tamasfe) - https://taplo.tamasfe.dev
