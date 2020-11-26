@@ -128,7 +128,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
-- Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
