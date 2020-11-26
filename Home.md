@@ -65,6 +65,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
+- Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Shell (@sclevine) - https://github.com/sclevine/yj
 
@@ -128,7 +129,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Python (@avakar) - https://github.com/avakar/pytoml
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
-- Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
