@@ -61,6 +61,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
+- Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
@@ -117,7 +118,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
 - JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/toml-j0.4
-- Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
+- Julia (@JuliaLang) - https://github.com/JuliaAttic/TOML.jl
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
