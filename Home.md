@@ -78,6 +78,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@dezhidki) - https://github.com/dezhidki/Tommy
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
+- D (@Kripth) - https://github.com/Kripth/toml
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
