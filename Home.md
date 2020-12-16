@@ -50,6 +50,9 @@ Implementations
 
 If you have an implementation, add it to this list! Please note the version tag that your parser supports in your README.
 
+### v1.0.0-rc.3 compliant
+- Go (@komika) - https://github.com/komkom/toml
+
 ### v1.0.0-rc.1 compliant
 
 - C (@cktan) - https://github.com/cktan/tomlc99
