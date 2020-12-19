@@ -21,7 +21,8 @@ Projects using TOML
 - [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
 - [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
 - [dynaconf](https://github.com/rochacbruno/dynaconf) - Python configuration management (with Flask & Django support)
-- [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool 
+- [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool
+- [fpm](https://github.com/fortran-lang/fpm) - Fortran package manager 
 - [GitLab CI (Runner)](https://gitlab.com/gitlab-org/gitlab-runner) - The GitLab CI Multi Runner, written in Go.
 - [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
@@ -56,6 +57,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
@@ -63,7 +65,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v1.0.0-rc.1 compliant
 
 - Erlang (@filmor) - https://github.com/filmor/tomerl
-- Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
