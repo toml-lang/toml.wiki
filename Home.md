@@ -212,19 +212,20 @@ Language agnostic test suite for TOML decoders and encoders
 Editor support
 --------------
 
-- Atom - https://github.com/atom/language-toml
-- Emacs (@dryman) - https://github.com/dryman/toml-mode.el
-- GEdit (GtkSourceView) - https://github.com/liv-dumea/toml.lang
-- IntelliJ Family - https://plugins.jetbrains.com/plugin/8195-toml
-- jEdit (@djspiewak) - https://github.com/djspiewak/jedit-modes , toml.xml
-- Kate - An editor that runs on Linux, Mac and Windows (https://kate-editor.org/)
-- Notepad++ (@fireforge) - https://github.com/fireforge/toml-notepadplusplus
-- Sublime Text 3 (@jasonwilliams) - https://github.com/jasonwilliams/sublime_toml_highlighting
-- Synwrite - http://uvviewsoft.com/synwrite/download.html ; call Options/ Addons manager/ Install
-- TextMate (@infininight) - https://github.com/textmate/toml.tmbundle
-- Vim (@cespare) - https://github.com/cespare/vim-toml
-- Visual Studio Code - https://marketplace.visualstudio.com/items?itemName=be5invis.toml
-- Visual Studio Code (@tamasfe) - https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml
+- Atom (@atom) - [atom/language-toml](https://github.com/atom/language-toml)
+- Emacs (@dryman) - [dryman/toml-mode.el](https://github.com/dryman/toml-mode.el)
+- GEdit (@liv-dumea) - [liv-dumea/toml.lang](https://github.com/liv-dumea/toml.lang)
+- IntelliJ Family - [plugin/8195-toml](https://plugins.jetbrains.com/plugin/8195-toml)
+- jEdit (@djspiewak) - [djspiewak/jedit-modes](https://github.com/djspiewak/jedit-modes) - toml.xml
+- Kate - https://kate-editor.org/ - An editor that runs on Linux, Mac and Windows
+- Notepad++ (@fireforge) - [fireforge/toml-notepadplusplus](https://github.com/fireforge/toml-notepadplusplus)
+- Sublime Text 3 (@jasonwilliams) - [jasonwilliams/sublime_toml_highlighting](https://github.com/jasonwilliams/sublime_toml_highlighting)
+- Synwrite - http://uvviewsoft.com/synwrite/download.html - Options &gt; Addons manager &gt; Install
+- TextMate (@infininight) - [textmate/toml.tmbundle](https://github.com/toml.tmbundle)
+- Vim (@cespare) - [github.com/cespare/vim-toml](https://github.com/cespare/vim-toml)
+- Visual Studio Code - [be5invis.toml](https://marketplace.visualstudio.com/items?itemName=be5invis.toml)
+- Visual Studio Code (@tamasfe) - [tamasfe.even-better-toml](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml)
+- Visual Studio - [MadsKristensen.SyntaxHighlightingPack](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack)
 
 Encoders
 --------------
