@@ -12,7 +12,7 @@ Projects using TOML
 -------------------
 
 - [Ballerina](https://ballerina.io/) - A programming language and platform (uses TOML files in its package manager and for its configuration API)
-- [Black](https://black.readthedocs.io/en/stable/index.html) - "The uncompromising code formatter" for Python files. Uses TOML files for its project configuration, exclusively (unsurprising given the description).
+- [Black](https://black.readthedocs.io/en/stable/index.html) - A python code formatter.
 - [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
 - [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
 - [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
@@ -26,7 +26,7 @@ Projects using TOML
 - [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
 - [Hugo](http://gohugo.io/) - Static site generator in Go.
-- [isort](https://pypi.org/project/isort/) - "isort your imports so you don't have to." Organizes import statements in Python files. Can use TOML files for configuration options and profile selection, most notably so it doesn't conflict with [Black](https://black.readthedocs.io/en/stable/index.html) (another TOML user!).
+- [isort](https://pypi.org/project/isort/) - Python import statement organizer.
 - [InfluxDB](http://influxdb.com/) - Distributed time series database.
 - [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
 - [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
@@ -51,6 +51,7 @@ Implementations
 If you have an implementation, add it to this list! Please note the version tag that your parser supports in your README.
 
 ### v1.0.0-rc.3 compliant
+
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
@@ -60,6 +61,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 
 ### v1.0.0-rc.1 compliant
+
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
@@ -105,6 +107,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
+- CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
@@ -132,7 +135,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - Python (@avakar) - https://github.com/avakar/pytoml
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
-- CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
 
@@ -162,10 +164,10 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### Unknown (or pre-v0.1.0) compliance
 
+- C (@mzgoddard) - https://github.com/mzgoddard/tomlc
 - C#/.NET - https://github.com/LBreedlove/Toml.net
 - C#/.NET - https://github.com/rossipedia/toml-net
 - C#/.NET - https://github.com/RichardVasquez/TomlDotNet
-- C (@mzgoddard) - https://github.com/mzgoddard/tomlc
 - C++ (@evilncrazy) - https://github.com/evilncrazy/ctoml
 - CoffeeScript (@biilmann) - https://github.com/biilmann/coffee-toml
 - D - https://github.com/iccodegr/toml.d
@@ -203,6 +205,7 @@ Validators
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml/tree/master/cmd/tomlv
 - Haskell (@vmchale) - https://github.com/vmchale/tomlcheck
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev
+- toml online parser (@bobfang1992) - https://toml-parser.com
 
 Language agnostic test suite for TOML decoders and encoders
 -----------------------------------------------------------
@@ -243,15 +246,16 @@ Converters
 
 - jsontoml (@thompelletier) - https://github.com/pelletier/go-toml#tools
 - remarshal (@dbohdan) - https://github.com/dbohdan/remarshal
-- yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
-- yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
 - Tomen (Toml/Xml) (@danielargent) - https://github.com/DanielArgent/Tomen
 - tomljson (@thompelletier) - https://github.com/pelletier/go-toml#tools
+- yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
+- yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
 
 Online Tools
 ------------
-- toml online parser (@bobfang1992) - https://toml-parser.com
+
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev (formatter)
+- toml online parser (@bobfang1992) - https://toml-parser.com
 
 Formatters
 ----------
