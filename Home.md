@@ -54,12 +54,12 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
+- C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Go (@komika) - https://github.com/komkom/toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 
 ### v1.0.0-rc.1 compliant
-- C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
