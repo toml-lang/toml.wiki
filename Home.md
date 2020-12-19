@@ -51,13 +51,14 @@ Implementations
 If you have an implementation, add it to this list! Please note the version tag that your parser supports in your README.
 
 ### v1.0.0-rc.3 compliant
-- Go (@komika) - https://github.com/komkom/toml
-
-### v1.0.0-rc.1 compliant
-
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
+- Go (@komika) - https://github.com/komkom/toml
+- Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
+- Rust (@tamasfe) - https://github.com/tamasfe/taplo
+
+### v1.0.0-rc.1 compliant
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
@@ -68,9 +69,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
-- Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
-- Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Shell (@sclevine) - https://github.com/sclevine/yj
 
 ### v0.5.0 compliant
