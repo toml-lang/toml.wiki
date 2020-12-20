@@ -7,6 +7,7 @@ Rules
 - Listings are alphabetical, please add your project in the correct order.
 - If you want to add a new category or otherwise make a big change, please open an issue on this repository to discuss it first.
 - Keep being your awesome self!
+
 Implementations
 ---------------
 
