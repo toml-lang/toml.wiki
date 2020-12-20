@@ -1,7 +1,6 @@
 Home
 ====
 - [**Rules**](#rules)
-- [**Projects using TOML**](#projects-using-toml)
 - [**Implementations**](#implementations)
   - [v1.0.0-rc.3 compliant](#v100-rc3-compliant)
   - [v1.0.0-rc.1 compliant](#v100-rc1-compliant)
@@ -18,3 +17,4 @@ Home
 - [**Converters**](#converters)
 - [**Online Tools**](#online-tools)
 - [**Formatters**](#formatters)
+- [**Projects using TOML**](#projects-using-toml)
