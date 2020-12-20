@@ -7,45 +7,6 @@ Rules
 - Listings are alphabetical, please add your project in the correct order.
 - If you want to add a new category or otherwise make a big change, please open an issue on this repository to discuss it first.
 - Keep being your awesome self!
-
-Projects using TOML
--------------------
-
-- [Ballerina](https://ballerina.io/) - A programming language and platform (uses TOML files in its package manager and for its configuration API)
-- [Black](https://black.readthedocs.io/en/stable/index.html) - A python code formatter.
-- [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
-- [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
-- [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
-- [Cargo](http://doc.crates.io) - The Rust language's package manager.
-- [containerd](https://containerd.io/) - an industry-standard container runtime
-- [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
-- [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
-- [dynaconf](https://github.com/rochacbruno/dynaconf) - Python configuration management (with Flask & Django support)
-- [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool
-- [fpm](https://github.com/fortran-lang/fpm) - Fortran package manager 
-- [GitLab CI (Runner)](https://gitlab.com/gitlab-org/gitlab-runner) - The GitLab CI Multi Runner, written in Go.
-- [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
-- [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
-- [Hugo](http://gohugo.io/) - Static site generator in Go.
-- [isort](https://pypi.org/project/isort/) - Python import statement organizer.
-- [InfluxDB](http://influxdb.com/) - Distributed time series database.
-- [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
-- [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
-- [matterbridge](https://github.com/42wim/matterbridge) - A simple chat bridge between more than 10 protocols 
-- [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
-- [mq](https://github.com/noisytoot/mq) - A program that asks you maths questions, written in Perl 6.
-- [Nano](https://github.com/nanocurrency/nano-node) - The Nano cryptocurrency uses TOML for [configuration](https://docs.nano.org/running-a-node/configuration/)
-- [pip](https://github.com/pypa/pip) - The Python package installer.
-- [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
-- [Pkg](https://github.com/JuliaLang/Pkg.jl) - Package manager for the Julia language.
-- [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
-- [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
-- [Telegraf](https://github.com/influxdata/telegraf) - Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
-- [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
-- [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
-- [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
-- [yam](https://github.com/spapanik/yamk) - Yet Another Make
-
 Implementations
 ---------------
 
@@ -262,3 +223,41 @@ Formatters
 ----------
 
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev
+
+Projects using TOML
+-------------------
+
+- [Ballerina](https://ballerina.io/) - A programming language and platform (uses TOML files in its package manager and for its configuration API)
+- [Black](https://black.readthedocs.io/en/stable/index.html) - A python code formatter.
+- [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
+- [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
+- [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
+- [Cargo](http://doc.crates.io) - The Rust language's package manager.
+- [containerd](https://containerd.io/) - an industry-standard container runtime
+- [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
+- [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
+- [dynaconf](https://github.com/rochacbruno/dynaconf) - Python configuration management (with Flask & Django support)
+- [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool
+- [fpm](https://github.com/fortran-lang/fpm) - Fortran package manager 
+- [GitLab CI (Runner)](https://gitlab.com/gitlab-org/gitlab-runner) - The GitLab CI Multi Runner, written in Go.
+- [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
+- [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
+- [Hugo](http://gohugo.io/) - Static site generator in Go.
+- [isort](https://pypi.org/project/isort/) - Python import statement organizer.
+- [InfluxDB](http://influxdb.com/) - Distributed time series database.
+- [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
+- [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
+- [matterbridge](https://github.com/42wim/matterbridge) - A simple chat bridge between more than 10 protocols 
+- [MeTA](https://github.com/meta-toolkit/meta) - Modern C++ data science toolkit.
+- [mq](https://github.com/noisytoot/mq) - A program that asks you maths questions, written in Perl 6.
+- [Nano](https://github.com/nanocurrency/nano-node) - The Nano cryptocurrency uses TOML for [configuration](https://docs.nano.org/running-a-node/configuration/)
+- [pip](https://github.com/pypa/pip) - The Python package installer.
+- [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
+- [Pkg](https://github.com/JuliaLang/Pkg.jl) - Package manager for the Julia language.
+- [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
+- [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
+- [Telegraf](https://github.com/influxdata/telegraf) - Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
+- [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
+- [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
+- [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
+- [yam](https://github.com/spapanik/yamk) - Yet Another Make
