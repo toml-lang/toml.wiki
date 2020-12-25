@@ -213,6 +213,7 @@ Converters
 - tomljson (@thompelletier) - https://github.com/pelletier/go-toml#tools
 - yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
 - yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
+- yj (@stephen_levine) https://github.com/sclevine/yj
 
 Online Tools
 ------------
