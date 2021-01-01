@@ -21,13 +21,13 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
+- Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 
 ### v1.0.0-rc.1 compliant
 
 - Erlang (@filmor) - https://github.com/filmor/tomerl
-- Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
