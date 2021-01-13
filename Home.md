@@ -16,6 +16,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v1.0.0 compliant
 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
+- Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 
 ### v1.0.0-rc.3 compliant
@@ -23,7 +24,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
-- Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
