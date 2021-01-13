@@ -15,13 +15,13 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v1.0.0 compliant
 
+- C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 
 ### v1.0.0-rc.3 compliant
 
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
-- C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
