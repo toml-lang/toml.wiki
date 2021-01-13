@@ -2,6 +2,7 @@ Home
 ====
 - [**Rules**](#rules)
 - [**Implementations**](#implementations)
+  - [v1.0.0 compliant](#v100-compliant)
   - [v1.0.0-rc.3 compliant](#v100-rc3-compliant)
   - [v1.0.0-rc.1 compliant](#v100-rc1-compliant)
   - [v0.5.0 compliant](#v050-compliant)
