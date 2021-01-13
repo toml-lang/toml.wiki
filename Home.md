@@ -13,6 +13,10 @@ Implementations
 
 If you have an implementation, add it to this list! Please note the version tag that your parser supports in your README.
 
+### v1.0.0 compliant
+
+- Swift (@dduan) - https://github.com/dduan/TOMLDecoder
+
 ### v1.0.0-rc.3 compliant
 
 - C (@cktan) - https://github.com/cktan/tomlc99
@@ -61,7 +65,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
-- Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 
 ### v0.4.0 compliant
