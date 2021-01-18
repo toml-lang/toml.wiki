@@ -18,6 +18,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 
 ### v1.0.0-rc.3 compliant
@@ -26,14 +27,20 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - Go (@komika) - https://github.com/komkom/toml
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
+
+### v1.0.0-rc.2 compliant
+
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.1 compliant
 
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
+- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
