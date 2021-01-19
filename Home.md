@@ -177,6 +177,7 @@ Validators
 
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml/tree/master/cmd/tomlv
 - Haskell (@vmchale) - https://github.com/vmchale/tomlcheck
+- JavaScript (@ota-meshi) - https://github.com/ota-meshi/eslint-plugin-toml
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev
 - toml online parser (@bobfang1992) - https://toml-parser.com
 
@@ -234,6 +235,7 @@ Online Tools
 Formatters
 ----------
 
+- JavaScript (@ota-meshi) - https://github.com/ota-meshi/eslint-plugin-toml
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev
 
 Projects using TOML
