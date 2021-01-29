@@ -59,6 +59,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - D (@Kripth) - https://github.com/Kripth/toml
+- Dart (@just95) - https://github.com/just95/toml.dart
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
@@ -86,7 +87,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
-- Dart (@just95) - https://github.com/just95/toml.dart
 - Erlang - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
 - Go (@naoina) - https://github.com/naoina/toml
