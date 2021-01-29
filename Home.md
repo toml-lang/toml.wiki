@@ -20,6 +20,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
+- Go (@komika) - https://github.com/komkom/toml
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
