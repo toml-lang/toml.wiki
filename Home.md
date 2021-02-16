@@ -23,6 +23,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Go (@komika) - https://github.com/komkom/toml
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 
 ### v1.0.0-rc.3 compliant
@@ -44,7 +45,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
-- Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
