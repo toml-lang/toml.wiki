@@ -19,6 +19,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- Dart (@just95) - https://github.com/just95/toml.dart
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
@@ -59,7 +60,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - D (@Kripth) - https://github.com/Kripth/toml
-- Dart (@just95) - https://github.com/just95/toml.dart
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
