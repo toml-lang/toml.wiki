@@ -201,7 +201,7 @@ Editor support
 - Notepad++ (@fireforge) - [fireforge/toml-notepadplusplus](https://github.com/fireforge/toml-notepadplusplus)
 - Sublime Text 3 (@jasonwilliams) - [jasonwilliams/sublime_toml_highlighting](https://github.com/jasonwilliams/sublime_toml_highlighting)
 - Synwrite - http://uvviewsoft.com/synwrite/download.html - Options &gt; Addons manager &gt; Install
-- TextMate (@infininight) - [textmate/toml.tmbundle](https://github.com/toml.tmbundle)
+- TextMate (@infininight) - [textmate/toml.tmbundle](https://github.com/textmate/toml.tmbundle)
 - Vim (@cespare) - [github.com/cespare/vim-toml](https://github.com/cespare/vim-toml)
 - Visual Studio Code - [be5invis.toml](https://marketplace.visualstudio.com/items?itemName=be5invis.toml)
 - Visual Studio Code (@tamasfe) - [tamasfe.even-better-toml](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml)
