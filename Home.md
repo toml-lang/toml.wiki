@@ -25,6 +25,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
+- Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 
