@@ -28,6 +28,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
+- Rust (@tamasfe) - https://github.com/tamasfe/taplo
 
 ### v1.0.0-rc.3 compliant
 
@@ -35,7 +36,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 - JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
-- Rust (@tamasfe) - https://github.com/tamasfe/taplo
 
 ### v1.0.0-rc.2 compliant
 
@@ -233,7 +233,7 @@ Converters
 Online Tools
 ------------
 
-- Taplo (@tamasfe) - https://taplo.tamasfe.dev (formatter)
+- Taplo (@tamasfe) - https://taplo.tamasfe.dev/editor (formatter, JSON converter)
 - toml online parser (@bobfang1992) - https://toml-parser.com
 
 Formatters
