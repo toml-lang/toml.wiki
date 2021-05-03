@@ -23,35 +23,39 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.3 compliant
 
 - Go (@komika) - https://github.com/komkom/toml
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.2 compliant
 
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.1 compliant
 
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - Shell (@sclevine) - https://github.com/sclevine/yj
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.5.0 compliant
 
@@ -67,7 +71,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
@@ -77,6 +81,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 
 ### v0.4.0 compliant
@@ -97,7 +102,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Haskell (@cies) - https://github.com/cies/htoml
 - Java (@mwanji) - https://github.com/mwanji/toml4j
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/TOML-javalib
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
 - JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/toml-j0.4
@@ -114,19 +119,22 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.3.0 compliant
 
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.2.0 compliant
 
 - Go (@achun) - https://github.com/achun/tom-toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/CoffeeScript: node.js/browser (@redhotvengeance) - https://github.com/redhotvengeance/topl (topl npm package)
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@pygy) - https://github.com/pygy/TOML.jl
 - PHP (@zidizei) - https://github.com/zidizei/toml-php
 - Racket (@greghendershott) - https://github.com/greghendershott/toml
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.1.0 compliant
 
@@ -135,9 +143,10 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Emacs Lisp (@gongoZ) - https://github.com/gongo/emacs-toml
 - Haxe (@raincole) - https://github.com/raincole/haxetoml
 - Java (@johnlcox) - https://github.com/johnlcox/toml4j
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript/CoffeeScript: node.js/browser (@ricardobeat) - https://github.com/ricardobeat/toml.js (npm install tomljs)
-- JavaScript/TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Python (@hit9) - https://github.com/hit9/toml.py
+- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### Unknown (or pre-v0.1.0) compliance
 
