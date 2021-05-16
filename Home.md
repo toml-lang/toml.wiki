@@ -19,6 +19,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- C#/.NET (@dezhidki) - https://github.com/dezhidki/Tommy
+- C#/.NET (@SamboyCoding) - https://github.com/SamboyCoding/Tomlet
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
@@ -62,7 +64,6 @@ If you have an implementation, add it to this list! Please note the version tag 
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
-- C#/.NET (@dezhidki) - https://github.com/dezhidki/Tommy
 - C#/.NET (@paiden) - https://github.com/paiden/Nett
 - C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - D (@Kripth) - https://github.com/Kripth/toml
