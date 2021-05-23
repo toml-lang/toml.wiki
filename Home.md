@@ -12,7 +12,7 @@ Implementations
 ---------------
 
 If you have an implementation, add it to this list!
-Please note the version tag that your parser supports in your README.
+Please note the highest TOML version tag that your parser supports in your README.
 
 ### v1.0.0 compliant
 
@@ -30,35 +30,24 @@ Please note the version tag that your parser supports in your README.
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
+- Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.3 compliant
 
-- Go (@komika) - https://github.com/komkom/toml
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-
-### v1.0.0-rc.2 compliant
-
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.1 compliant
 
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - Shell (@sclevine) - https://github.com/sclevine/yj
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.5.0 compliant
 
@@ -71,10 +60,8 @@ Please note the version tag that your parser supports in your README.
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
-- JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- JavaScript/TypeScript: Node.js/io.js/browser (@sgarciac) - https://github.com/sgarciac/bombadil
+- JavaScript (@sgarciac) - https://github.com/sgarciac/bombadil
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
@@ -83,7 +70,6 @@ Please note the version tag that your parser supports in your README.
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 
 ### v0.4.0 compliant
@@ -96,19 +82,16 @@ Please note the version tag that your parser supports in your README.
 - Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
-- Erlang - https://github.com/dozzie/toml
+- Erlang (@dozzie) - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
+- Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@kezhuw) - https://github.com/kezhuw/toml
 - Go (@naoina) - https://github.com/naoina/toml
-- Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
 - Haskell (@cies) - https://github.com/cies/htoml
 - Java (@mwanji) - https://github.com/mwanji/toml4j
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/TOML-javalib
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- JavaScript: Node.js/io.js/browser (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
-- JavaScript: Node.js/io.js/browser (@iarna) - https://www.npmjs.com/package/@iarna/toml
-- JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/toml-j0.4
-- Julia (@JuliaLang) - https://github.com/JuliaAttic/TOML.jl
+- JavaScript (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
+- JavaScript (@jakwings) - https://github.com/jakwings/toml-j0.4
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
@@ -121,22 +104,14 @@ Please note the version tag that your parser supports in your README.
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-
-### v0.3.0 compliant
-
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.2.0 compliant
 
 - Go (@achun) - https://github.com/achun/tom-toml
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- JavaScript/CoffeeScript: node.js/browser (@redhotvengeance) - https://github.com/redhotvengeance/topl (topl npm package)
+- JavaScript (@redhotvengeance) - https://github.com/redhotvengeance/topl (topl npm package)
 - Julia (@pygy) - https://github.com/pygy/TOML.jl
 - PHP (@zidizei) - https://github.com/zidizei/toml-php
 - Racket (@greghendershott) - https://github.com/greghendershott/toml
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v0.1.0 compliant
 
@@ -145,10 +120,8 @@ Please note the version tag that your parser supports in your README.
 - Emacs Lisp (@gongoZ) - https://github.com/gongo/emacs-toml
 - Haxe (@raincole) - https://github.com/raincole/haxetoml
 - Java (@johnlcox) - https://github.com/johnlcox/toml4j
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- JavaScript/CoffeeScript: node.js/browser (@ricardobeat) - https://github.com/ricardobeat/toml.js (npm install tomljs)
+- JavaScript (@ricardobeat) - https://github.com/ricardobeat/toml.js (npm install tomljs)
 - Python (@hit9) - https://github.com/hit9/toml.py
-- TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### Unknown (or pre-v0.1.0) compliance
 
@@ -157,7 +130,6 @@ Please note the version tag that your parser supports in your README.
 - C# - https://github.com/RichardVasquez/TomlDotNet
 - C# - https://github.com/rossipedia/toml-net
 - C++ (@evilncrazy) - https://github.com/evilncrazy/ctoml
-- CoffeeScript (@biilmann) - https://github.com/biilmann/coffee-toml
 - D - https://github.com/iccodegr/toml.d
 - Erlang - https://github.com/kalta/etoml.git
 - Erlang - https://github.com/kaos/tomle
@@ -166,9 +138,10 @@ Please note the version tag that your parser supports in your README.
 - Java - https://github.com/asafh/jtoml
 - Java (@agrison) - https://github.com/agrison/jtoml
 - Java w/ ANTLR (@MatthiasSchuetz) - https://github.com/mschuetz/toml
-- JavaScript: node.js/browser (@alexanderbeletsky) - https://github.com/alexanderbeletsky/toml-js (npm browser amd)
-- JavaScript: node.js/browser (@Jonarod) - https://github.com/Jonarod/markty-TOML
-- Literate CoffeeScript (@JonathanAbrams) - https://github.com/JonAbrams/tomljs
+- JavaScript (@alexanderbeletsky) - https://github.com/alexanderbeletsky/toml-js (npm browser amd)
+- JavaScript (@biilmann) - https://github.com/biilmann/coffee-toml
+- JavaScript (@Jonarod) - https://github.com/Jonarod/markty-TOML
+- JavaScript (@JonathanAbrams) - https://github.com/JonAbrams/tomljs
 - Objective C (@mneorr) - https://github.com/mneorr/toml-objc.git
 - Objective-C (@SteveStreza) - https://github.com/amazingsyco/TOML
 - Perl (@alexkalderimis) - https://github.com/alexkalderimis/config-toml.pl
@@ -194,7 +167,6 @@ Validators
 - Haskell (@vmchale) - https://github.com/vmchale/tomlcheck
 - JavaScript (@ota-meshi) - https://github.com/ota-meshi/eslint-plugin-toml
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev
-- toml online parser (@bobfang1992) - https://toml-parser.com
 
 Language agnostic test suite for TOML decoders and encoders
 -----------------------------------------------------------
@@ -215,18 +187,18 @@ Editor support
 - Synwrite - http://uvviewsoft.com/synwrite/download.html - Options &gt; Addons manager &gt; Install
 - TextMate (@infininight) - [textmate/toml.tmbundle](https://github.com/textmate/toml.tmbundle)
 - Vim (@cespare) - [github.com/cespare/vim-toml](https://github.com/cespare/vim-toml)
+- Visual Studio - [MadsKristensen.SyntaxHighlightingPack](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack)
 - Visual Studio Code - [be5invis.toml](https://marketplace.visualstudio.com/items?itemName=be5invis.toml)
 - Visual Studio Code (@tamasfe) - [tamasfe.even-better-toml](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml)
-- Visual Studio - [MadsKristensen.SyntaxHighlightingPack](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack)
 
 Encoders
 --------------
 
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
-- JavaScript: Node.js/io.js/browser (@iarna) - https://npmjs.com/package/@iarna/toml
-- JavaScript: Node.js/io.js/browser (@jakwings) - https://github.com/jakwings/tomlify-j0.4
-- JavaScript: Node.js/io.js/browser (@KenanY) - https://github.com/KenanY/json2toml
+- JavaScript (@iarna) - https://npmjs.com/package/@iarna/toml
+- JavaScript (@jakwings) - https://github.com/jakwings/tomlify-j0.4
+- JavaScript (@KenanY) - https://github.com/KenanY/json2toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - PHP (@ayushchd) - https://github.com/ayushchd/php-toml-encoder
 
@@ -245,7 +217,6 @@ Online Tools
 ------------
 
 - Taplo (@tamasfe) - https://taplo.tamasfe.dev/editor (formatter, JSON converter)
-- toml online parser (@bobfang1992) - https://toml-parser.com
 
 Formatters
 ----------
@@ -260,8 +231,8 @@ Projects using TOML
 - [Black](https://black.readthedocs.io/en/stable/index.html) - A python code formatter.
 - [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
 - [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
-- [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
 - [Cargo](http://doc.crates.io) - The Rust language's package manager.
+- [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
 - [containerd](https://containerd.io/) - an industry-standard container runtime
 - [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
 - [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
@@ -272,8 +243,8 @@ Projects using TOML
 - [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
 - [Hugo](http://gohugo.io/) - Static site generator in Go.
-- [isort](https://pypi.org/project/isort/) - Python import statement organizer.
 - [InfluxDB](http://influxdb.com/) - Distributed time series database.
+- [isort](https://pypi.org/project/isort/) - Python import statement organizer.
 - [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
 - [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
 - [matterbridge](https://github.com/42wim/matterbridge) - A simple chat bridge between more than 10 protocols 
