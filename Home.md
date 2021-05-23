@@ -11,16 +11,17 @@ Rules
 Implementations
 ---------------
 
-If you have an implementation, add it to this list! Please note the version tag that your parser supports in your README.
+If you have an implementation, add it to this list!
+Please note the version tag that your parser supports in your README.
 
 ### v1.0.0 compliant
 
 - C (@cktan) - https://github.com/cktan/tomlc99
+- C# (@dezhidki) - https://github.com/dezhidki/Tommy
+- C# (@SamboyCoding) - https://github.com/SamboyCoding/Tomlet
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
-- C#/.NET (@dezhidki) - https://github.com/dezhidki/Tommy
-- C#/.NET (@SamboyCoding) - https://github.com/SamboyCoding/Tomlet
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
@@ -29,8 +30,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
-- Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
+- Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 - TypeScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 
 ### v1.0.0-rc.3 compliant
@@ -61,11 +62,11 @@ If you have an implementation, add it to this list! Please note the version tag 
 
 ### v0.5.0 compliant
 
+- C# (@danielargent) - https://github.com/DanielArgent/Tomen
+- C# (@paiden) - https://github.com/paiden/Nett
+- C# (@xoofx) - https://github.com/xoofx/Tomlyn
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
-- C#/.NET (@danielargent) - https://github.com/DanielArgent/Tomen
-- C#/.NET (@paiden) - https://github.com/paiden/Nett
-- C#/.NET (@xoofx) - https://github.com/xoofx/Tomlyn
 - D (@Kripth) - https://github.com/Kripth/toml
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
@@ -88,7 +89,7 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### v0.4.0 compliant
 
 - C (@ajwans) - https://github.com/ajwans/libtoml
-- C#/.NET (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
+- C# (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
 - C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
@@ -97,8 +98,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
 - Erlang - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
-- Go (@naoina) - https://github.com/naoina/toml
 - Go (@kezhuw) - https://github.com/kezhuw/toml
+- Go (@naoina) - https://github.com/naoina/toml
 - Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
 - Haskell (@cies) - https://github.com/cies/htoml
 - Java (@mwanji) - https://github.com/mwanji/toml4j
@@ -113,9 +114,9 @@ If you have an implementation, add it to this list! Please note the version tag 
 - MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
 - OCaml (@mackwic) https://github.com/mackwic/to.ml
 - Perl (@karupanerura)- https://github.com/karupanerura/TOML-Parser
-- PHP (@yosymfony) - https://github.com/yosymfony/toml
-- PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
+- PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
+- PHP (@yosymfony) - https://github.com/yosymfony/toml
 - Python (@avakar) - https://github.com/avakar/pytoml
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
@@ -152,9 +153,9 @@ If you have an implementation, add it to this list! Please note the version tag 
 ### Unknown (or pre-v0.1.0) compliance
 
 - C (@mzgoddard) - https://github.com/mzgoddard/tomlc
-- C#/.NET - https://github.com/LBreedlove/Toml.net
-- C#/.NET - https://github.com/rossipedia/toml-net
-- C#/.NET - https://github.com/RichardVasquez/TomlDotNet
+- C# - https://github.com/LBreedlove/Toml.net
+- C# - https://github.com/RichardVasquez/TomlDotNet
+- C# - https://github.com/rossipedia/toml-net
 - C++ (@evilncrazy) - https://github.com/evilncrazy/ctoml
 - CoffeeScript (@biilmann) - https://github.com/biilmann/coffee-toml
 - D - https://github.com/iccodegr/toml.d
@@ -162,8 +163,8 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Erlang - https://github.com/kaos/tomle
 - Go (@laurent22) - https://github.com/laurent22/toml-go
 - Haskell (@seliopou) - https://github.com/seliopou/toml
-- Java (@agrison) - https://github.com/agrison/jtoml
 - Java - https://github.com/asafh/jtoml
+- Java (@agrison) - https://github.com/agrison/jtoml
 - Java w/ ANTLR (@MatthiasSchuetz) - https://github.com/mschuetz/toml
 - JavaScript: node.js/browser (@alexanderbeletsky) - https://github.com/alexanderbeletsky/toml-js (npm browser amd)
 - JavaScript: node.js/browser (@Jonarod) - https://github.com/Jonarod/markty-TOML
@@ -171,16 +172,16 @@ If you have an implementation, add it to this list! Please note the version tag 
 - Objective C (@mneorr) - https://github.com/mneorr/toml-objc.git
 - Objective-C (@SteveStreza) - https://github.com/amazingsyco/TOML
 - Perl (@alexkalderimis) - https://github.com/alexkalderimis/config-toml.pl
-- PHP (@jimbomoss) - https://github.com/jamesmoss/toml
-- PHP (@coop182) - https://github.com/coop182/toml-php
 - PHP (@checkdomain) - https://github.com/checkdomain/toml
+- PHP (@coop182) - https://github.com/coop182/toml-php
+- PHP (@jimbomoss) - https://github.com/jamesmoss/toml
 - PHP php7 extension (@shukean) - https://github.com/shukean/php-toml
-- Python (@f03lipe) - https://github.com/f03lipe/toml-python
 - Python - https://github.com/bryant/pytoml
 - Python (@elssar) - https://github.com/elssar/tomlgun
+- Python (@f03lipe) - https://github.com/f03lipe/toml-python
 - Python (@marksteve) - https://github.com/marksteve/toml-ply
-- Ruby (@jm) - https://github.com/jm/toml (toml gem)
 - Ruby (@charliesome) - https://github.com/charliesome/toml2 (toml2 gem)
+- Ruby (@jm) - https://github.com/jm/toml (toml gem)
 - Ruby (@sandeepravi) - https://github.com/sandeepravi/tomlp (tomlp gem)
 - Rust (@mneumann) - https://github.com/mneumann/rust-toml
 - Scala - https://github.com/axelarge/tomelette
