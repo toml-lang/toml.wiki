@@ -23,6 +23,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
 - Dart (@just95) - https://github.com/just95/toml.dart
+- Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
 - Go (@komika) - https://github.com/komkom/toml
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
@@ -41,7 +42,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 ### v1.0.0-rc.1 compliant
 
-- Erlang (@filmor) - https://github.com/filmor/tomerl
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
