@@ -25,7 +25,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
-- Go (@komika) - https://github.com/komkom/toml
+- Go (@komika) - https://github.com/komkom/toml *Hexadecimal numbers not supported
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
