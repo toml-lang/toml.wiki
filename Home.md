@@ -25,6 +25,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
+- Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@komika) - https://github.com/komkom/toml *Hexadecimal numbers not supported
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
@@ -85,7 +86,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Crystal (@manastech) - https://github.com/manastech/crystal-toml
 - Erlang (@dozzie) - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
-- Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@kezhuw) - https://github.com/kezhuw/toml
 - Go (@naoina) - https://github.com/naoina/toml
 - Haskell (@cies) - https://github.com/cies/htoml
