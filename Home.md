@@ -202,6 +202,7 @@ Encoders
 - JavaScript (@KenanY) - https://github.com/KenanY/json2toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
 - PHP (@ayushchd) - https://github.com/ayushchd/php-toml-encoder
+- Python (@hukkin) - https://github.com/hukkin/tomli-w
 
 Converters
 ----------
