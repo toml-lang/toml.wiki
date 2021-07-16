@@ -258,6 +258,7 @@ Projects using TOML
 - [Pipenv](https://github.com/kennethreitz/pipenv) - Python Development Workflow for Humans.
 - [Pkg](https://github.com/JuliaLang/Pkg.jl) - Package manager for the Julia language.
 - [Poetry](https://github.com/sdispater/poetry) - Python dependency management and packaging made easy.
+- [soupault](https://soupault.app) - Static website generator based on HTML element tree rewriting, uses TOML for configuration.
 - [Stellar](https://www.stellar.org/developers/guides/walkthroughs/how-to-complete-stellar-toml.html) - The stellar.toml file is used in issuing a token on the Stellar network.
 - [Telegraf](https://github.com/influxdata/telegraf) - Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
 - [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
