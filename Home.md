@@ -29,6 +29,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Go (@komika) - https://github.com/komkom/toml *Hexadecimal numbers not supported
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - OCaml (@dmbaturin) - https://github.com/dmbaturin/otoml (`opam install otoml`)
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
@@ -46,7 +47,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
-- Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
