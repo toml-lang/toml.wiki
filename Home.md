@@ -43,6 +43,8 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
 
+### v1.0.0-rc.2 compliant
+
 ### v1.0.0-rc.1 compliant
 
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
@@ -106,6 +108,8 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
+
+### v0.3.0 compliant
 
 ### v0.2.0 compliant
 
