@@ -28,6 +28,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@komika) - https://github.com/komkom/toml *Hexadecimal numbers not supported
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
+- Java (@cowtowncoder) - https://github.com/FasterXML/jackson-dataformats-text
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
