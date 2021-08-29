@@ -22,6 +22,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - C++ (@cktan) - https://github.com/cktan/tomlcpp
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
+- Crystal (@syeopite) - https://github.com/syeopite/ctoml-cr (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
