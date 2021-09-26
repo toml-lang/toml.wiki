@@ -1,3 +1,0 @@
-# bepis!
-
-`so epic`
