@@ -205,6 +205,7 @@ Encoders
 
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
+- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - JavaScript (@iarna) - https://npmjs.com/package/@iarna/toml
 - JavaScript (@jakwings) - https://github.com/jakwings/tomlify-j0.4
 - JavaScript (@KenanY) - https://github.com/KenanY/json2toml
