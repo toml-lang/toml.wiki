@@ -45,6 +45,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 ### v1.0.0-rc.3 compliant
 
 - Go (@thompelletier) - https://github.com/pelletier/go-toml
+- Go (@sclevine) - https://github.com/sclevine/yj
 
 ### v1.0.0-rc.2 compliant
 
@@ -55,7 +56,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
-- Shell (@sclevine) - https://github.com/sclevine/yj
 
 ### v0.5.0 compliant
 
