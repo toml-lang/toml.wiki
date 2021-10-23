@@ -34,6 +34,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - OCaml (@dmbaturin) - https://github.com/dmbaturin/otoml (`opam install otoml`)
+- Perl (@sysread) - https://github.com/sysread/TOML-Tiny
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
