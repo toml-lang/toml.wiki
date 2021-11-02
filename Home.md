@@ -30,6 +30,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Go (@komika) - https://github.com/komkom/toml
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - Java (@cowtowncoder) - https://github.com/FasterXML/jackson-dataformats-text
+- Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
@@ -67,7 +68,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - D (@Kripth) - https://github.com/Kripth/toml
 - Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
-- Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
 - JavaScript (@sgarciac) - https://github.com/sgarciac/bombadil
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
