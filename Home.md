@@ -43,7 +43,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Python (@hukkin) - https://github.com/hukkin/tomli
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
-- Swift (@LebJe) - https://github.con/LebJe/TOMLKit
+- Swift (@LebJe) - https://github.com/LebJe/TOMLKit
 
 ### v1.0.0-rc.3 compliant
 
