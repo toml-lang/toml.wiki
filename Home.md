@@ -33,7 +33,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
-- Lua (@LebJe) - https://github.com/LebJe/toml.lua
+- Lua (@LebJe) - https://github.com/LebJe/toml.lua (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - OCaml (@dmbaturin) - https://github.com/dmbaturin/otoml (`opam install otoml`)
 - Perl (@sysread) - https://github.com/sysread/TOML-Tiny
