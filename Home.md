@@ -39,7 +39,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Perl (@sysread) - https://github.com/sysread/TOML-Tiny
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
-- Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp
+- Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
 - Python (@hukkin) - https://github.com/hukkin/tomli
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
