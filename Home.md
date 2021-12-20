@@ -42,6 +42,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
 - Python (@hukkin) - https://github.com/hukkin/tomli
+- Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
 - Swift (@LebJe) - https://github.com/LebJe/TOMLKit
@@ -59,7 +60,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - JavaScript (@iarna) - https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1
 - Pascal (@genericptr) - https://github.com/genericptr/fpTOML
-- Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 
 ### v0.5.0 compliant
