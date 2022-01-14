@@ -67,7 +67,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 - C# (@danielargent) - https://github.com/DanielArgent/Tomen
 - C# (@paiden) - https://github.com/paiden/Nett
-- C# (@xoofx) - https://github.com/xoofx/Tomlyn
 - C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - D (@Kripth) - https://github.com/Kripth/toml
