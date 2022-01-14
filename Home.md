@@ -19,6 +19,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C# (@dezhidki) - https://github.com/dezhidki/Tommy
 - C# (@SamboyCoding) - https://github.com/SamboyCoding/Tomlet
+- C# (@xoofx) - https://github.com/xoofx/Tomlyn
 - C++ (@cktan) - https://github.com/cktan/tomlcpp (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - C++ (@marzer) - https://github.com/marzer/tomlplusplus
 - C++ (@ToruNiina) - https://github.com/ToruNiina/toml11
