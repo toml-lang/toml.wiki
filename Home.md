@@ -176,6 +176,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 Validators
 ----------
 
+- C# (@xoofx) - https://github.com/xoofx/Tomlyn
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml/tree/master/cmd/tomlv
 - Haskell (@vmchale) - https://github.com/vmchale/tomlcheck
 - JavaScript (@ota-meshi) - https://github.com/ota-meshi/eslint-plugin-toml
