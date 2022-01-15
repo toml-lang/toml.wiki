@@ -277,4 +277,5 @@ Projects using TOML
 - [tox](https://github.com/tox-dev/tox) - Command line driven CI frontend and development task automation tool
 - [Traefik](https://traefik.io/) - Modern HTTP reverse proxy.
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
+- [whelk](https://github.com/shimpe/whelk) - Python3 tool to extract supercollider help files (language for audio synthesis and algorithmic composition) from TOML-syntax comments embedded in the source code of quarks (= supercollider extensions).
 - [yam](https://github.com/spapanik/yamk) - Yet Another Make
