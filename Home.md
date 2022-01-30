@@ -280,3 +280,4 @@ Projects using TOML
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
 - [whelk](https://github.com/shimpe/whelk) - Python3 tool to extract supercollider help files (language for audio synthesis and algorithmic composition) from TOML-syntax comments embedded in the source code of quarks (= supercollider extensions).
 - [yam](https://github.com/spapanik/yamk) - Yet Another Make
+- [ddnsc](https://github.com/shyaminayesh/ddnsc) - Simple and lightweight dynamic DNS client
