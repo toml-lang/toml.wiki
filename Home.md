@@ -28,6 +28,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Dart (@just95) - https://github.com/just95/toml.dart
 - Erlang (@filmor) - https://github.com/filmor/tomerl
 - Fortran (@awvwgk) - https://github.com/toml-f/toml-f
+- Go (@pelletier) - https://github.com/pelletier/go-toml
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@komika) - https://github.com/komkom/toml
 - Go (@sclevine) - https://github.com/sclevine/yj (CLI using [BurntSushi/toml](https://github.com/BurntSushi/toml))
@@ -54,8 +55,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - [Xojo](https://www.xojo.com/) (@ktekinay) - https://github.com/ktekinay/Xojo-TOML/
 
 ### v1.0.0-rc.3 compliant
-
-- Go (@thompelletier) - https://github.com/pelletier/go-toml
 
 ### v1.0.0-rc.2 compliant
 
