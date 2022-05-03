@@ -50,7 +50,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Rust (@epage) - https://github.com/ordian/toml_edit
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
-- Swift (@LebJe) - https://github.com/LebJe/TOMLKit
+- Swift (@LebJe) - https://github.com/LebJe/TOMLKit (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
 - V (@Larpon) - https://github.com/vlang/v/tree/master/vlib/toml
 - [Xojo](https://www.xojo.com/) (@ktekinay) - https://github.com/ktekinay/Xojo-TOML/
 
