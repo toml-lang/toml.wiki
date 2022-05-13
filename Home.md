@@ -80,7 +80,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - Python (@uiri) - https://github.com/uiri/toml
-- R (@eddelbuettel) - http://github.com/eddelbuettel/rcpptoml
+- R (@eddelbuettel) - https://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
@@ -200,7 +200,7 @@ Editor support
 - Kate - https://kate-editor.org/ - An editor that runs on Linux, Mac and Windows
 - Notepad++ (@fireforge) - [fireforge/toml-notepadplusplus](https://github.com/fireforge/toml-notepadplusplus)
 - Sublime Text 3 (@jasonwilliams) - [jasonwilliams/sublime_toml_highlighting](https://github.com/jasonwilliams/sublime_toml_highlighting)
-- Synwrite - http://uvviewsoft.com/synwrite/download.html - Options &gt; Addons manager &gt; Install
+- Synwrite - https://cudatext.github.io/synwrite/ - Options &gt; Addons manager &gt; Install
 - TextMate (@infininight) - [textmate/toml.tmbundle](https://github.com/textmate/toml.tmbundle)
 - Vim (@cespare) - [github.com/cespare/vim-toml](https://github.com/cespare/vim-toml)
 - Visual Studio - [MadsKristensen.SyntaxHighlightingPack](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack)
@@ -249,10 +249,10 @@ Projects using TOML
 - [Black](https://black.readthedocs.io/en/stable/index.html) - A python code formatter.
 - [bloom.api](https://github.com/untoldone/bloomapi) - Create APIs out of public datasources.
 - [Bors-NG](https://bors.tech) - A merge bot for GitHub pull requests.
-- [Cargo](http://doc.crates.io) - The Rust language's package manager.
+- [Cargo](https://doc.rust-lang.org/cargo/) - The Rust language's package manager.
 - [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
 - [containerd](https://containerd.io/) - an industry-standard container runtime
-- [CUAUV](http://cuauv.org) - Cornell University Autonomous Underwater Vehicle
+- [CUAUV](https://cuauv.org) - Cornell University Autonomous Underwater Vehicle
 - [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
 - [dynaconf](https://github.com/rochacbruno/dynaconf) - Python configuration management (with Flask & Django support)
 - [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool
@@ -260,8 +260,8 @@ Projects using TOML
 - [GitLab CI (Runner)](https://gitlab.com/gitlab-org/gitlab-runner) - The GitLab CI Multi Runner, written in Go.
 - [habitat](https://www.habitat.sh/) - Modern applications with built-in automation.
 - [Heka](https://hekad.readthedocs.org) - Stream processing system by Mozilla.
-- [Hugo](http://gohugo.io/) - Static site generator in Go.
-- [InfluxDB](http://influxdb.com/) - Distributed time series database.
+- [Hugo](https://gohugo.io/) - Static site generator in Go.
+- [InfluxDB](https://www.influxdata.com/products/influxdb-overview/) - Distributed time series database.
 - [isort](https://pypi.org/project/isort/) - Python import statement organizer.
 - [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
 - [luna](https://github.com/lare96/luna) - Runescape emulator for the #317 protocol.
