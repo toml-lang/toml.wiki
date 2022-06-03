@@ -253,6 +253,7 @@ Projects using TOML
 - [Cloud Native Buildpacks](https://buildpacks.io) - tools that transform application source code to OCI images
 - [containerd](https://containerd.io/) - an industry-standard container runtime
 - [CUAUV](https://cuauv.org) - Cornell University Autonomous Underwater Vehicle
+- [ddnsc](https://github.com/shyaminayesh/ddnsc) - Simple and lightweight dynamic DNS client
 - [dep](https://github.com/golang/dep/blob/master/docs/Gopkg.toml.md) - Golang's soon-to-be official dependency management tool
 - [dynaconf](https://github.com/rochacbruno/dynaconf) - Python configuration management (with Flask & Django support)
 - [flit](https://github.com/takluyver/flit) - Simplified, declarative, PEP-518 compliant Python packaging tool
@@ -281,4 +282,4 @@ Projects using TOML
 - [Tuubes](https://github.com/tuubes) - Distributed cross-version Minecraft server in Scala
 - [whelk](https://github.com/shimpe/whelk) - Python3 tool to extract supercollider help files (language for audio synthesis and algorithmic composition) from TOML-syntax comments embedded in the source code of quarks (= supercollider extensions).
 - [yam](https://github.com/spapanik/yamk) - Yet Another Make
-- [ddnsc](https://github.com/shyaminayesh/ddnsc) - Simple and lightweight dynamic DNS client
+- [zola](https://github.com/getzola/zola) - A fast static site generator in a single binary with everything built-in.
