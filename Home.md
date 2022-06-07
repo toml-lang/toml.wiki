@@ -32,6 +32,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@komika) - https://github.com/komkom/toml
 - Go (@sclevine) - https://github.com/sclevine/yj (CLI using [BurntSushi/toml](https://github.com/BurntSushi/toml))
+- Haskell (@brandonchinn178) - https://github.com/brandonchinn178/toml-reader
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - Java (@cowtowncoder) - https://github.com/FasterXML/jackson-dataformats-text
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
