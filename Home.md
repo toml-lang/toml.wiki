@@ -49,6 +49,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Python (@hukkin) - https://github.com/hukkin/tomli
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
+- Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Rust (@epage) - https://github.com/ordian/toml_edit
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
@@ -83,6 +84,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Python (@uiri) - https://github.com/uiri/toml
 - R (@eddelbuettel) - https://github.com/eddelbuettel/rcpptoml
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
+- Ruby (@pawandubey) - https://github.com/pawandubey/troml (troml gem)
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
