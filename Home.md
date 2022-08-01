@@ -208,7 +208,7 @@ Editor support
 - Vim (@cespare) - [github.com/cespare/vim-toml](https://github.com/cespare/vim-toml)
 - Visual Studio - [MadsKristensen.SyntaxHighlightingPack](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack)
 - Visual Studio Code - [be5invis.toml](https://marketplace.visualstudio.com/items?itemName=be5invis.toml)
-- Visual Studio Code (@tamasfe) - [tamasfe.even-better-toml](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml)
+- Visual Studio Code (@tamasfe) - Taplo - [tamasfe/taplo (Github)](https://github.com/tamasfe/taplo),  [tamasfe.even-better-toml (VSCode Marketplace)](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml), [tamasfe/even-better-toml (Open VSX)](https://open-vsx.org/extension/tamasfe/even-better-toml)
 
 Encoders
 --------------
