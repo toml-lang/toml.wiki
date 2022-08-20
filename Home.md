@@ -63,6 +63,8 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 ### v1.0.0-rc.2 compliant
 
+- Zig (@jmuk) - https://github.com/jmuk/zig-toml
+
 ### v1.0.0-rc.1 compliant
 
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
@@ -90,6 +92,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
 - Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
+- Zig (@aeronavery) - https://github.com/aeronavery/zig-toml
 
 ### v0.4.0 compliant
 
@@ -100,7 +103,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
-- Crystal (@manastech) - https://github.com/manastech/crystal-toml
+- Crystal (@manastech) - https://crystal-community/toml.cr (previously https://github.com/manastech/crystal-toml)
 - Erlang (@dozzie) - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
 - Go (@kezhuw) - https://github.com/kezhuw/toml
