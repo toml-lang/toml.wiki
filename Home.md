@@ -16,6 +16,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 ### v1.0.0 compliant
 
+- Ada (@pmderodat) - https://github.com/pmderodat/ada-toml
 - C (@cktan) - https://github.com/cktan/tomlc99
 - C# (@dezhidki) - https://github.com/dezhidki/Tommy
 - C# (@SamboyCoding) - https://github.com/SamboyCoding/Tomlet
