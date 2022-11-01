@@ -61,6 +61,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Swift (@LebJe) - https://github.com/LebJe/TOMLKit (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
 - V (@Larpon) - https://github.com/vlang/v/tree/master/vlib/toml
 - [Xojo](https://www.xojo.com/) (@ktekinay) - https://github.com/ktekinay/Xojo-TOML/
+- Zig (@xEgoist) - https://codeberg.org/Egoist/toml-zig
 
 ### v1.0.0-rc.3 compliant
 
