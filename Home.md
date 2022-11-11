@@ -49,7 +49,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
-- Python (@hukkin) - https://github.com/hukkin/tomli ([included](https://peps.python.org/pep-0680/) in [Python 3.11](https://docs.python.org/3.11/library/tomllib.html))
+- Python (@hukkin) - https://github.com/hukkin/tomli ([included](https://peps.python.org/pep-0680/) in Python 3.11 as [`tomllib`](https://docs.python.org/3.11/library/tomllib.html))
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
