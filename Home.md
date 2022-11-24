@@ -236,12 +236,12 @@ Converters
 
 - jsontoml (@thompelletier) - https://github.com/pelletier/go-toml#tools
 - remarshal (@dbohdan) - https://github.com/dbohdan/remarshal
+- shale (@kgiszczak) https://github.com/kgiszczak/shale (TOML to/from JSON/YAML/XML)
 - Tomen (Toml/Xml) (@danielargent) - https://github.com/DanielArgent/Tomen
 - tomljson (@thompelletier) - https://github.com/pelletier/go-toml#tools
 - yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
 - yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
 - yj (@stephen_levine) https://github.com/sclevine/yj
-- shale (@kgiszczak) https://github.com/kgiszczak/shale (TOML to/from JSON/YAML/XML)
 
 Online Tools
 ------------
