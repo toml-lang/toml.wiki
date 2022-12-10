@@ -40,6 +40,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Java (@cowtowncoder) - https://github.com/FasterXML/jackson-dataformats-text
 - Java (@TheElectronWill) - https://github.com/TheElectronWill/Night-Config
 - JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
+- JavaScript (@huan231) - https://github.com/huan231/toml-nodejs
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Kotlin (@valderman) - https://github.com/valderman/4koma
 - Lua (@LebJe) - https://github.com/LebJe/toml.lua (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
