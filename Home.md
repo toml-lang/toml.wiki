@@ -1,6 +1,6 @@
 Welcome to the official TOML wiki! This is a space for the community to catalog various TOML-related projects. We'd love you to contribute!
 
-Rules uwu
+Rules
 -----
 
 - Be careful when editing this document. It's a valuable resource, so proofread your work and make sure it's right.
