@@ -160,28 +160,16 @@ Editor support
 | Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=be5invis.toml                         |
 | Visual Studio Code | https://github.com/tamasfe/taplo                                                          |
 
-Encoders
---------------
-
-- Dart (@just95) - https://github.com/just95/toml.dart
-- Go w/ Reflection (@BurntSushi) - https://github.com/BurntSushi/toml
-- JavaScript (@LongTengDao) - https://www.npmjs.com/package/@ltd/j-toml
-- JavaScript (@iarna) - https://npmjs.com/package/@iarna/toml
-- JavaScript (@jakwings) - https://github.com/jakwings/tomlify-j0.4
-- JavaScript (@KenanY) - https://github.com/KenanY/json2toml
-- Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
-- PHP (@ayushchd) - https://github.com/ayushchd/php-toml-encoder
-- Python (@hukkin) - https://github.com/hukkin/tomli-w
-
 Converters
 ----------
 
 | Tool               | Repo                                         | Notes                                           |
 | ----               | -----                                        | -----                                           |
-| toml2nt, nt2toml   | https://github.com/AndydeCleyre/nestedtextto | between NestedText and JSON, YAML, or TOML      |
+| json2toml          | https://github.com/KenanY/json2toml          | from JSON                                       |
+| jsontoml, tomljson | https://github.com/pelletier/go              | to/from JSON                                    |
 | remarshal          | https://github.com/dbohdan/remarshal         | between CBOR, JSON, MessagePack, TOML, and YAML |
 | shale              | https://github.com/kgiszczak/shale           | between JSON, YAML, TOML, CSV or XML            |
-| jsontoml, tomljson | https://github.com/pelletier/go              | to/from JSON                                    |
+| toml2nt, nt2toml   | https://github.com/AndydeCleyre/nestedtextto | between NestedText and JSON, YAML, or TOML      |
 | yj                 | https://github.com/sclevine/yj               | between YAML, TOML, JSON, and HCL               |
 
 Formatters
