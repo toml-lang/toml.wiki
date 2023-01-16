@@ -131,26 +131,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
 
-### v0.3.0 compliant
-
-### v0.2.0 compliant
-
-- Go (@achun) - https://github.com/achun/tom-toml
-- JavaScript (@redhotvengeance) - https://github.com/redhotvengeance/topl (topl npm package)
-- Julia (@pygy) - https://github.com/pygy/TOML.jl
-- PHP (@zidizei) - https://github.com/zidizei/toml-php
-- Racket (@greghendershott) - https://github.com/greghendershott/toml
-
-### v0.1.0 compliant
-
-- Clojure (@manicolosi) - https://github.com/manicolosi/clojoml
-- Common Lisp (@pnathan) - https://github.com/pnathan/pp-toml
-- Emacs Lisp (@gongoZ) - https://github.com/gongo/emacs-toml
-- Haxe (@raincole) - https://github.com/raincole/haxetoml
-- Java (@johnlcox) - https://github.com/johnlcox/toml4j
-- JavaScript (@ricardobeat) - https://github.com/ricardobeat/toml.js (npm install tomljs)
-- Python (@hit9) - https://github.com/hit9/toml.py
-
 ### Unknown (or pre-v0.1.0) compliance
 
 - C (@mzgoddard) - https://github.com/mzgoddard/tomlc
