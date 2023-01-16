@@ -45,14 +45,15 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Julia (@JuliaLang) - https://github.com/JuliaLang/TOML.jl
 - Kotlin (@valderman) - https://github.com/valderman/4koma
 - Lua (@LebJe) - https://github.com/LebJe/toml.lua (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
+- MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
 - Nim (@status-im) - https://github.com/status-im/nim-toml-serialization
 - OCaml (@dmbaturin) - https://github.com/dmbaturin/otoml (`opam install otoml`)
 - Perl (@sysread) - https://github.com/sysread/TOML-Tiny
 - Perl (@FGasper) - https://github.com/FGasper/p5-TOML-XS (binding of [tomlc99](https://github.com/cktan/tomlc99))
-- Perl6/Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Python (@bobfang1992) - https://github.com/bobfang1992/pytomlpp (wrapper of [tomlplusplus](https://github.com/marzer/tomlplusplus))
 - Python (@hukkin) - https://github.com/hukkin/tomli ([included](https://peps.python.org/pep-0680/) in Python 3.11 as [`tomllib`](https://docs.python.org/3.11/library/tomllib.html))
 - Python (@sdispater) - https://github.com/sdispater/tomlkit
+- Raku (@tony-o) - https://github.com/tony-o/raku-toml
 - Ruby (@fbernier) - https://github.com/fbernier/tomlrb (tomlrb gem)
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Ruby (@kgiszczak) - https://github.com/kgiszczak/tomlib (tomlib gem, binding of [tomlc99](https://github.com/cktan/tomlc99))
@@ -101,32 +102,22 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 ### v0.4.0 compliant
 
-- C (@ajwans) - https://github.com/ajwans/libtoml
-- C# (@azyobuzin) - https://github.com/azyobuzin/HyperTomlProcessor
-- C++ (@andrusha97) - https://github.com/andrusha97/loltoml
 - C++ (@mayah) - https://github.com/mayah/tinytoml
 - CHICKEN Scheme (@caolan) - https://github.com/caolan/chicken-toml
 - Clojure (@lantiga) - https://github.com/lantiga/clj-toml
 - Common Lisp (@sgarciac) - https://github.com/sgarciac/sawyer
-- Crystal (@manastech) - https://crystal-community/toml.cr (previously https://github.com/manastech/crystal-toml)
+- Crystal (@manastech) https://github.com/manastech/crystal-toml
 - Erlang (@dozzie) - https://github.com/dozzie/toml
 - Fortran (@gregfi) - https://github.com/gregfi/f_tomlc99
-- Go (@kezhuw) - https://github.com/kezhuw/toml
 - Go (@naoina) - https://github.com/naoina/toml
-- Haskell (@cies) - https://github.com/cies/htoml
 - Java (@mwanji) - https://github.com/mwanji/toml4j
-- Java (@TheElectronWill) - https://github.com/TheElectronWill/TOML-javalib
 - JavaScript (@BinaryMuse) - https://github.com/BinaryMuse/toml-node
-- JavaScript (@jakwings) - https://github.com/jakwings/toml-j0.4
 - LabVIEW (@dbtaylor) - https://github.com/erdosmiller/lv-toml
 - Lua (@jonstoler) - https://github.com/jonstoler/lua-toml
-- MATLAB (@g-s-k) - https://github.com/g-s-k/matlab-toml
 - OCaml (@mackwic) https://github.com/mackwic/to.ml
-- Perl (@karupanerura)- https://github.com/karupanerura/TOML-Parser
 - PHP (@betrixed) - https://github.com/betrixed/Toml-Pun8
 - PHP (@leonelquinteros) - https://github.com/leonelquinteros/php-toml.git
 - PHP (@yosymfony) - https://github.com/yosymfony/toml
-- Python (@avakar) - https://github.com/avakar/pytoml
 - Raku (@atweiden) - https://github.com/atweiden/config-toml
 - Scala (@jvican) - https://github.com/jvican/stoml
 - Swift (@jdfergason) - https://github.com/jdfergason/swift-toml
