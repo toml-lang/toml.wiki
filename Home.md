@@ -36,6 +36,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Go (@sclevine) - https://github.com/sclevine/yj (CLI using [BurntSushi/toml](https://github.com/BurntSushi/toml))
 - Guile Scheme (@hylophile) - https://github.com/hylophile/guile-toml
 - Haskell (@brandonchinn178) - https://github.com/brandonchinn178/toml-reader
+- Haskell (@kowainik) - https://github.com/kowainik/tomland
 - Janet (@pyrmont) - https://github.com/pyrmont/tomlin
 - Java (@Tomlj) - https://github.com/tomlj/tomlj
 - Java (@cowtowncoder) - https://github.com/FasterXML/jackson-dataformats-text
@@ -58,6 +59,8 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
 - Ruby (@kgiszczak) - https://github.com/kgiszczak/tomlib (tomlib gem, binding of [tomlc99](https://github.com/cktan/tomlc99))
 - Ruby (@mame) - https://github.com/mame/perfect_toml (perfect_toml gem)
+- R (@eddelbuettel) - https://github.com/eddelbuettel/rcpptoml
+- Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Rust (@epage) - https://github.com/ordian/toml_edit
 - Rust (@tamasfe) - https://github.com/tamasfe/taplo
 - Swift (@dduan) - https://github.com/dduan/TOMLDecoder
@@ -79,25 +82,13 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 ### v0.5.0 compliant
 
-- C# (@danielargent) - https://github.com/DanielArgent/Tomen
-- C# (@paiden) - https://github.com/paiden/Nett
-- C++ (@skystrife) - https://github.com/skystrife/cpptoml
 - C++ (@ToruNiina) - https://github.com/ToruNiina/Boost.toml
 - D (@Kripth) - https://github.com/Kripth/toml
-- Elixir (@bitwalker) - https://github.com/bitwalker/toml-elixir
-- Haskell (@kowainik) - https://github.com/kowainik/tomland
-- JavaScript (@lepzulnag) - https://www.npmjs.com/package/fast-toml
-- JavaScript (@sgarciac) - https://github.com/sgarciac/bombadil
 - Nim (@NimParsers) - https://github.com/NimParsers/parsetoml
 - Objective-C (@monkeydom) - https://github.com/monkeydom/ObjectiveTOML
 - Python (@alethiophile) - https://github.com/alethiophile/qtoml
 - Python (@uiri) - https://github.com/uiri/toml
-- R (@eddelbuettel) - https://github.com/eddelbuettel/rcpptoml
-- Ruby (@emancu) - https://github.com/emancu/toml-rb (toml-rb gem)
-- Ruby (@pawandubey) - https://github.com/pawandubey/troml (troml gem)
-- Rust (@alexcrichton) - https://github.com/alexcrichton/toml-rs
 - Smalltalk (@DraagrenKirneh) - https://github.com/DraagrenKirneh/TOML
-- Wren (@datatypevoid) - https://github.com/datatypevoid/wren-toml
 - Zig (@aeronavery) - https://github.com/aeronavery/zig-toml
 
 ### v0.4.0 compliant
