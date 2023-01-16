@@ -69,8 +69,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - [Xojo](https://www.xojo.com/) (@ktekinay) - https://github.com/ktekinay/Xojo-TOML/
 - Zig (@xEgoist) - https://codeberg.org/Egoist/toml-zig
 
-### v1.0.0-rc.3 compliant
-
 ### v1.0.0-rc.2 compliant
 
 - Zig (@jmuk) - https://github.com/jmuk/zig-toml
