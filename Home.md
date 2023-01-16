@@ -176,23 +176,18 @@ Encoders
 Converters
 ----------
 
-- jsontoml (@thompelletier) - https://github.com/pelletier/go-toml#tools
-- NestedTextTo - https://github.com/AndydeCleyre/nestedtextto (`toml2nt`, `nt2toml`)
-- remarshal (@dbohdan) - https://github.com/dbohdan/remarshal
-- shale (@kgiszczak) - https://github.com/kgiszczak/shale (TOML to/from JSON/YAML/XML)
-- Tomen (Toml/Xml) (@danielargent) - https://github.com/DanielArgent/Tomen
-- tomljson (@thompelletier) - https://github.com/pelletier/go-toml#tools
-- yaml2toml (@jtyr) - https://github.com/jtyr/yaml2toml-converter
-- yaml2toml.dart (@just95) - https://github.com/just95/yaml2toml.dart
-- yj (@stephen_levine) - https://github.com/sclevine/yj
-
-Online Tools
-------------
-
-- Taplo (@tamasfe) - https://taplo.tamasfe.dev/editor (formatter, JSON converter)
+| Tool               | Repo                                         | Notes                                           |
+| ----               | -----                                        | -----                                           |
+| toml2nt, nt2toml   | https://github.com/AndydeCleyre/nestedtextto | between NestedText and JSON, YAML, or TOML      |
+| remarshal          | https://github.com/dbohdan/remarshal         | between CBOR, JSON, MessagePack, TOML, and YAML |
+| shale              | https://github.com/kgiszczak/shale           | between JSON, YAML, TOML, CSV or XML            |
+| jsontoml, tomljson | https://github.com/pelletier/go              | to/from JSON                                    |
+| yj                 | https://github.com/sclevine/yj               | between YAML, TOML, JSON, and HCL               |
 
 Formatters
 ----------
 
-- JavaScript (@ota-meshi) - https://github.com/ota-meshi/eslint-plugin-toml
-- Taplo (@tamasfe) - https://taplo.tamasfe.dev
+| Notes                       | Repo                                            |
+| --------                    | ----                                            |
+| ESLint plugin               | https://github.com/ota-meshi/eslint-plugin-toml |
+| Online formatter, converter | https://taplo.tamasfe.dev                       |
