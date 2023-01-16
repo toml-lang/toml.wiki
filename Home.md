@@ -150,12 +150,12 @@ Editor support
 | GEdit              | https://github.com/liv-dumea/toml.lang                                                    |
 | IntelliJ Family    | https://plugins.jetbrains.com/plugin/8195-toml                                            |
 | jEdit              | https://github.com/djspiewak/jedit-modes                                                  |
-| Kate               | https://kate-editor.org/                                                                  |
+| Kate               | Built-in (https://kate-editor.org/)                                                       |
 | Notepad++          | https://github.com/fireforge/toml-notepadplusplus                                         |
 | Sublime Text 3     | https://github.com/jasonwilliams/sublime_toml_highlighting                                |
 | Synwrite           | https://cudatext.github.io/synwrite/                                                      |
 | TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
-| Vim                | https://github.com/cespare/vim-toml                                                       |
+| Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
 | Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=be5invis.toml                         |
 | Visual Studio Code | https://github.com/tamasfe/taplo                                                          |
