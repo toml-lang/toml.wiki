@@ -33,7 +33,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 - Go (@pelletier) - https://github.com/pelletier/go-toml
 - Go (@BurntSushi) - https://github.com/BurntSushi/toml
 - Go (@komika) - https://github.com/komkom/toml
-- Go (@sclevine) - https://github.com/sclevine/yj (CLI using [BurntSushi/toml](https://github.com/BurntSushi/toml))
 - Guile Scheme (@hylophile) - https://github.com/hylophile/guile-toml
 - Haskell (@brandonchinn178) - https://github.com/brandonchinn178/toml-reader
 - Haskell (@kowainik) - https://github.com/kowainik/tomland
