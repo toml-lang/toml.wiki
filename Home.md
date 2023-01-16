@@ -135,10 +135,10 @@ Validators
 | JavaScript | https://github.com/ota-meshi/eslint-plugin-toml          |       |
 | Taplo      | https://taplo.tamasfe.dev                                |       |
 
-Language agnostic test suite for TOML decoders and encoders
------------------------------------------------------------
+Test suite
+----------
 
-- toml-test - https://github.com/BurntSushi/toml-test
+- Language agnostic test suite - https://github.com/BurntSushi/toml-test
 
 Editor support
 --------------
