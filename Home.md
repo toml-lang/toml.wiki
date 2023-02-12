@@ -49,6 +49,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
+| Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
@@ -93,7 +94,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C++         | https://github.com/ToruNiina/Boost.toml    |       |
 | D           | https://github.com/Kripth/toml             |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
-| Objective-C | https://github.com/monkeydom/ObjectiveTOML |       |
 | Python      | https://github.com/alethiophile/qtoml      |       |
 | Python      | https://github.com/uiri/toml               |       |
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
