@@ -32,6 +32,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
+| Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Go           | https://github.com/komkom/toml                        |                                      |
 | Go           | https://github.com/pelletier/go-toml                  |                                      |
