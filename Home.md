@@ -49,6 +49,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | JavaScript   | https://www.npmjs.com/package/@ltd/j-toml             |                                      |
 | Julia        | https://github.com/JuliaLang/TOML.jl                  |                                      |
 | Kotlin       | https://github.com/valderman/4koma                    |                                      |
+| LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
@@ -76,6 +77,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 [tomlc99]:      https://github.com/cktan/tomlc99
 [tomlplusplus]: https://github.com/marzer/tomlplusplus
 [tomllib]:      https://docs.python.org/3.11/library/tomllib.html
+[toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 
 ### v1.0.0-rc.2 compliant
 
