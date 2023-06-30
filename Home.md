@@ -40,6 +40,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
 | Haskell      | https://github.com/kowainik/tomland                   |                                      |
+| Haskell      | https://github.com/glguy/toml-parser                  |                                      |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                      |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                      |
