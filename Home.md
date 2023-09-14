@@ -82,12 +82,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 [tomllib]:      https://docs.python.org/3.11/library/tomllib.html
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 
-### v1.0.0-rc.2 compliant
-
-| Language | Repo                             | Notes |
-| -------- | ----                             | ----- |
-| Zig      | https://github.com/jmuk/zig-toml |       |
-
 ### v1.0.0-rc.1 compliant
 
 | Language   | Repo                                                        | Notes |
