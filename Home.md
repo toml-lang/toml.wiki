@@ -77,6 +77,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Xojo         | https://github.com/ktekinay/Xojo-TOML/                |                                      |
 | Zig          | https://codeberg.org/Egoist/toml-zig                  |                                      |
 
+[toml11]:       https://github.com/ToruNiina/toml11
 [tomlc99]:      https://github.com/cktan/tomlc99
 [tomlplusplus]: https://github.com/marzer/tomlplusplus
 [tomllib]:      https://docs.python.org/3.11/library/tomllib.html
@@ -139,7 +140,7 @@ Validators
 Test suite
 ----------
 
-- Language agnostic test suite - https://github.com/BurntSushi/toml-test
+- Language agnostic test suite - https://github.com/toml-lang/toml-test
 
 Editor support
 --------------
