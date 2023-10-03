@@ -95,7 +95,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
-| C++         | https://github.com/ToruNiina/Boost.toml    |       |
 | D           | https://github.com/Kripth/toml             |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
 | Python      | https://github.com/alethiophile/qtoml      |       |
