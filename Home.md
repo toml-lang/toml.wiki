@@ -97,7 +97,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | --------    | ----                                       | ----- |
 | D           | https://github.com/Kripth/toml             |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
-| Python      | https://github.com/alethiophile/qtoml      |       |
 | Python      | https://github.com/uiri/toml               |       |
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
 | Zig         | https://github.com/aeronavery/zig-toml     |       |
