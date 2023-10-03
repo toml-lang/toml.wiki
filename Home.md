@@ -39,7 +39,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Go           | https://github.com/pelletier/go-toml                  |                                      |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
-| Haskell      | https://github.com/kowainik/tomland                   |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                      |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
@@ -96,6 +95,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
 | D           | https://github.com/Kripth/toml             |       |
+| Haskell     | https://github.com/kowainik/tomland        |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
 | Python      | https://github.com/uiri/toml               |       |
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
