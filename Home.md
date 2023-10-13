@@ -46,7 +46,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Java         | https://github.com/tomlj/tomlj                        |                                      |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
-| JavaScript   | https://www.npmjs.com/package/@ltd/j-toml             |                                      |
+| JavaScript   | https://github.com/LongTengDao/j-toml                 |                                      |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                      |
 | Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML](sjl) |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                      |
@@ -86,10 +86,10 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 ### v1.0.0-rc.1 compliant
 
-| Language   | Repo                                                        | Notes |
-| --------   | ----                                                        | ----- |
-| JavaScript | https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1 |       |
-| Pascal     | https://github.com/genericptr/fpTOML                        |       |
+| Language   | Repo                                 | Notes |
+| --------   | ----                                 | ----- |
+| JavaScript | https://github.com/iarna/iarna-toml  |       |
+| Pascal     | https://github.com/genericptr/fpTOML |       |
 
 ### v0.5.0 compliant
 
