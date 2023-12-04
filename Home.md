@@ -109,7 +109,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 | Language       | Repo                                            | Notes |
 | --------       | ----                                            | ----- |
-| C++            | https://github.com/mayah/tinytoml               |       |
 | CHICKEN Scheme | https://github.com/caolan/chicken-toml          |       |
 | Clojure        | https://github.com/lantiga/clj-toml             |       |
 | Common Lisp    | https://github.com/sgarciac/sawyer              |       |
