@@ -14,7 +14,7 @@ Implementations
 If you have an implementation, add it to this list!
 Please note the highest TOML version tag that your parser supports in your README.
 
-### v1.0.0 compliant
+### TOML v1.0.0
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
@@ -86,14 +86,14 @@ Please note the highest TOML version tag that your parser supports in your READM
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 [sjl]:          https://docs.julialang.org/en/v1/stdlib/TOML/
 
-### v1.0.0-rc.1 compliant
+### TOML v1.0.0-rc.1
 
 | Language   | Repo                                 | Notes |
 | --------   | ----                                 | ----- |
 | JavaScript | https://github.com/iarna/iarna-toml  |       |
 | Pascal     | https://github.com/genericptr/fpTOML |       |
 
-### v0.5.0 compliant
+### TOML v0.5.0
 
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
@@ -105,7 +105,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
 | Zig         | https://github.com/aeronavery/zig-toml     |       |
 
-### v0.4.0 compliant
+### TOML v0.4.0
 
 | Language       | Repo                                            | Notes |
 | --------       | ----                                            | ----- |
