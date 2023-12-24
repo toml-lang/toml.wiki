@@ -53,6 +53,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML][sjl] |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                      |
 | Kotlin       | https://github.com/valderman/4koma                    |                                      |
+| Kotlin       | https://github.com/akuleshov7/ktoml                   |                                      |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
