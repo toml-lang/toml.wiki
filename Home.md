@@ -157,6 +157,7 @@ Editor support
 | jEdit              | https://github.com/djspiewak/jedit-modes                                                  |
 | Kate               | Built-in (https://kate-editor.org/)                                                       |
 | Notepad++          | https://github.com/fireforge/toml-notepadplusplus                                         |
+| Pulsar             | https://github.com/pulsar-edit/pulsar                                                     |
 | Sublime Text 3     | https://github.com/jasonwilliams/sublime_toml_highlighting                                |
 | Synwrite           | Built-in (https://cudatext.github.io/synwrite/)                                           |
 | TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
