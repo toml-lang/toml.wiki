@@ -138,6 +138,7 @@ Validators
 | Go         | https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |       |
 | Haskell    | https://github.com/vmchale/tomlcheck                     |       |
 | JavaScript | https://github.com/ota-meshi/eslint-plugin-toml          |       |
+| Python     | https://github.com/yaegassy/toml-lint                    |       |
 | Taplo      | https://taplo.tamasfe.dev                                |       |
 
 Test suite
