@@ -164,7 +164,7 @@ Editor support
 | TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
 | Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
-| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=be5invis.toml                         |
+| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
 
 Converters
 ----------
