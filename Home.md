@@ -91,7 +91,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 | Language   | Repo                                 | Notes |
 | --------   | ----                                 | ----- |
-| JavaScript | https://github.com/iarna/iarna-toml  |       |
 | Pascal     | https://github.com/genericptr/fpTOML |       |
 
 ### TOML v0.5.0
