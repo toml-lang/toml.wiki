@@ -19,6 +19,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
+| Bash         | https://github.com/freshautomations/stoml             |                                      |
 | C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc99                      |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
