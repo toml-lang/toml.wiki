@@ -51,6 +51,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | JavaScript   | https://github.com/LongTengDao/j-toml                 |                                      |
 | JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                      |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                      |
+| JavaScript   | https://jsr.io/@std/toml                              | Monorepo: https://github.com/denoland/std |
 | Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML][sjl] |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                      |
 | Kotlin       | https://github.com/valderman/4koma                    |                                      |
