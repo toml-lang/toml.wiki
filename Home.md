@@ -64,6 +64,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
+| PHP          | https://github.com/vanodevium/toml                    |                                      |
 | PowerShell   | https://github.com/jborean93/PSToml                   | ConvertTo-Toml ConvertFrom-Toml      |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
 | Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
