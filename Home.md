@@ -58,6 +58,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Kotlin       | https://github.com/akuleshov7/ktoml                   |                                      |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
+| Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
