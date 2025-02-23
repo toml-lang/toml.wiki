@@ -14,13 +14,11 @@ Implementations
 If you have an implementation, add it to this list!
 Please note the highest TOML version tag that your parser supports in your README.
 
-### TOML v1.0.0
+### v1.0.0 compliant
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
-| Bash         | https://github.com/freshautomations/stoml             |                                      |
-| C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc99                      |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
@@ -28,7 +26,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
 | C++          | https://github.com/cktan/tomlcpp                      | binding of [tomlc99]                 |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
-| C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
+| C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      | +support for TOML 1.1 draft          |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                      |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                      |
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]                 |
@@ -42,23 +40,17 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
-| Jai          | https://github.com/sjorsdonkers/toml-jai              |                                      |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                      |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                      |
 | Java         | https://github.com/tomlj/tomlj                        |                                      |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
-| JavaScript   | https://github.com/LongTengDao/j-toml                 |                                      |
-| JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                      |
-| JavaScript   | https://github.com/sunnyadn/js-toml                   |                                      |
-| JavaScript   | https://jsr.io/@std/toml                              | Monorepo: https://github.com/denoland/std |
-| Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML][sjl] |
+| JavaScript   | https://www.npmjs.com/package/@ltd/j-toml             |                                      |
+| Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML](sjl) |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                      |
 | Kotlin       | https://github.com/valderman/4koma                    |                                      |
-| Kotlin       | https://github.com/akuleshov7/ktoml                   |                                      |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
-| Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
@@ -66,12 +58,10 @@ Please note the highest TOML version tag that your parser supports in your READM
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
-| PHP          | https://github.com/vanodevium/toml                    |                                      |
-| PowerShell   | https://github.com/jborean93/PSToml                   | ConvertTo-Toml ConvertFrom-Toml      |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
 | Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
 | Python       | https://github.com/sdispater/tomlkit                  |                                      |
-| R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
+| R            | https://github.com/eddelbuettel/rcpptoml              |                                      |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                      |
 | Ruby         | https://github.com/emancu/toml-rb                     |                                      |
@@ -79,7 +69,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
 | Rust         | https://github.com/tamasfe/taplo                      |                                      |
-| Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
+| Rust         | https://github.com/toml-rs/toml                       |                                      |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                      |
@@ -93,13 +83,14 @@ Please note the highest TOML version tag that your parser supports in your READM
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 [sjl]:          https://docs.julialang.org/en/v1/stdlib/TOML/
 
-### TOML v1.0.0-rc.1
+### v1.0.0-rc.1 compliant
 
-| Language   | Repo                                 | Notes |
-| --------   | ----                                 | ----- |
-| Pascal     | https://github.com/genericptr/fpTOML |       |
+| Language   | Repo                                                        | Notes |
+| --------   | ----                                                        | ----- |
+| JavaScript | https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1 |       |
+| Pascal     | https://github.com/genericptr/fpTOML                        |       |
 
-### TOML v0.5.0
+### v0.5.0 compliant
 
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
@@ -107,14 +98,14 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Haskell     | https://github.com/kowainik/tomland        |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
 | Python      | https://github.com/uiri/toml               |       |
-| Rust        | https://github.com/dtolnay/basic-toml      |       |
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
 | Zig         | https://github.com/aeronavery/zig-toml     |       |
 
-### TOML v0.4.0
+### v0.4.0 compliant
 
 | Language       | Repo                                            | Notes |
 | --------       | ----                                            | ----- |
+| C++            | https://github.com/mayah/tinytoml               |       |
 | CHICKEN Scheme | https://github.com/caolan/chicken-toml          |       |
 | Clojure        | https://github.com/lantiga/clj-toml             |       |
 | Common Lisp    | https://github.com/sgarciac/sawyer              |       |
@@ -143,8 +134,7 @@ Validators
 | Go         | https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |       |
 | Haskell    | https://github.com/vmchale/tomlcheck                     |       |
 | JavaScript | https://github.com/ota-meshi/eslint-plugin-toml          |       |
-| Python     | https://github.com/yaegassy/toml-lint                    |       |
-| Rust       | https://taplo.tamasfe.dev                                |       |
+| Taplo      | https://taplo.tamasfe.dev                                |       |
 
 Test suite
 ----------
@@ -163,13 +153,12 @@ Editor support
 | jEdit              | https://github.com/djspiewak/jedit-modes                                                  |
 | Kate               | Built-in (https://kate-editor.org/)                                                       |
 | Notepad++          | https://github.com/fireforge/toml-notepadplusplus                                         |
-| Pulsar             | Built-in (https://github.com/pulsar-edit/pulsar)                                          |
 | Sublime Text 3     | https://github.com/jasonwilliams/sublime_toml_highlighting                                |
 | Synwrite           | Built-in (https://cudatext.github.io/synwrite/)                                           |
 | TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
 | Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
-| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
+| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=be5invis.toml                         |
 
 Converters
 ----------
@@ -177,7 +166,7 @@ Converters
 | Tool               | Repo                                         | Notes                                           |
 | ----               | -----                                        | -----                                           |
 | json2toml          | https://github.com/KenanY/json2toml          | from JSON                                       |
-| jsontoml, tomljson | https://github.com/pelletier/go-toml         | to/from JSON                                    |
+| jsontoml, tomljson | https://github.com/pelletier/go              | to/from JSON                                    |
 | remarshal          | https://github.com/dbohdan/remarshal         | between CBOR, JSON, MessagePack, TOML, and YAML |
 | shale              | https://github.com/kgiszczak/shale           | between JSON, YAML, TOML, CSV or XML            |
 | toml2nt, nt2toml   | https://github.com/AndydeCleyre/nestedtextto | between NestedText and JSON, YAML, or TOML      |
