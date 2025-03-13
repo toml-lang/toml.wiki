@@ -59,7 +59,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
-| Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
+| Python       | https://github.com/hukkin/tomli                       | included since Python 3.11 as [tomllib] |
 | Python       | https://github.com/python-poetry/tomlkit              |                                      |
 | R            | https://github.com/eddelbuettel/rcpptoml              |                                      |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
