@@ -179,6 +179,7 @@ Converters
 | json2toml          | https://github.com/KenanY/json2toml          | from JSON                                       |
 | jsontoml, tomljson | https://github.com/pelletier/go-toml         | to/from JSON                                    |
 | remarshal          | https://github.com/dbohdan/remarshal         | between CBOR, JSON, MessagePack, TOML, and YAML |
+| lml                | https://github.com/mosteo/lml_ada            | from JSON, TOML to JSON, TOML, YAML             |
 | shale              | https://github.com/kgiszczak/shale           | between JSON, YAML, TOML, CSV or XML            |
 | toml2nt, nt2toml   | https://github.com/AndydeCleyre/nestedtextto | between NestedText and JSON, YAML, or TOML      |
 | yj                 | https://github.com/sclevine/yj               | between YAML, TOML, JSON, and HCL               |
