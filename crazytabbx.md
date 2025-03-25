@@ -91,6 +91,169 @@ Links
     [Docs](https://tabby.tabbyml.com/docs/welcome/)
     [API](https://tabby.tabbyml.com/api/)
 
-More
+MoreCoding LLMs Leaderboard
 
-    [Blog](https://tabby.tabbyml.com/blog/)
+Curated by [TabbyML Team](https://github.com/TabbyML/tabby) with ❤️ in San Francisco
+
+Last Updated: 11/13/2024
+
+WizardCoder-3B
+4.25%
+8.48%
+10.99%
+
+StarCoder-3B
+4.1%
+8.39%
+10.98%
+
+StarCoder-1B
+1.99%
+6.6%
+8.82%
+
+WizardCoder-1B
+2.25%
+6.14%
+
+    [Blog](https://tabby.tabbyml.com/blog/)🔧 AdministrationUpgrade
+
+Upgrade
+caution
+
+Before upgrade, make sure to [back up](https://tabby.tabbyml.com/docs/administration/backup/) the database.
+
+Tabby is a fast-evolving project, and we are constantly adding new features and fixing bugs. To keep up with the latest improvements, you should regularly upgrade your Tabby installation.
+
+Warning: Tabby does not support downgrade. Make sure to back up your meta data before upgrading.
+Upgrade Procedure
+
+The standard procedure for upgrading Tabby involves the following steps:
+
+    Back up the Tabby database.
+    Perform the upgrade
+        If using docker, pull the latest image: docker pull tabbyml/tabby
+        If using a standalone release, download it from the [releases page](https://github.com/TabbyML/tabby/releases) to replace the executable.
+        Otherwise, just:
+    Restart Tabby.
+
+That's it! You've successfully upgraded Tabby. If you encounter any issues, please consider joining our [slack community](https://links.tabbyml.com/join-slack) for help.
+[Edit this page](https://github.com/TabbyML/tabby/edit/main/website/docs/administration/upgrade.md)
+Previous
+Step 3 - Connect IDE / Editor Extensions
+Next
+Data BackupTabby
+[Docs](https://tabby.tabbyml.com/docs/welcome/)
+[Blog](https://tabby.tabbyml.com/blog/)
+[API](https://tabby.tabbyml.com/api/)
+[GitHub](https://github.com/TabbyML/tabby)
+
+    [👋 What's Tabby](https://tabby.tabbyml.com/docs/welcome/)
+    [🚀 Quick Start](https://tabby.tabbyml.com/docs/roadmap/#)
+    [🔧 Administration](https://tabby.tabbyml.com/docs/roadmap/#)
+    [💻 IDE / Editor Extensions](https://tabby.tabbyml.com/docs/roadmap/#)
+    [🧑‍🔬 Models Registry](https://tabby.tabbyml.com/docs/models/)
+    [⁉️ Frequently Asked Questions](https://tabby.tabbyml.com/docs/faq/)
+    [🗺️ Roadmap](https://tabby.tabbyml.com/docs/roadmap/)
+    [📚 References](https://tabby.tabbyml.com/docs/roadmap/#)
+        [Programming Languages](https://tabby.tabbyml.com/docs/references/programming-languages/)
+        [Cloud Deployment](https://tabby.tabbyml.com/docs/roadmap/#)
+        [Models HTTP API](https://tabby.tabbyml.com/docs/roadmap/#)
+            [Amazon Bedrock](https://tabby.tabbyml.com/docs/references/models-http-api/amazon-bedrock/)
+            [Anthropic Claude](https://tabby.tabbyml.com/docs/references/models-http-api/anthropic-claude/)
+            [Azure OpenAI](https://tabby.tabbyml.com/docs/references/models-http-api/azure-openai/)
+            [DeepInfra](https://tabby.tabbyml.com/docs/references/models-http-api/deepinfra/)
+            [DeepSeek](https://tabby.tabbyml.com/docs/references/models-http-api/deepseek/)
+            [Fireworks](https://tabby.tabbyml.com/docs/references/models-http-api/fireworks/)
+            [Jan AI](https://tabby.tabbyml.com/docs/references/models-http-api/jan.ai/)
+            [llama.cpp](https://tabby.tabbyml.com/docs/references/models-http-api/llama.cpp/)
+            [llamafile](https://tabby.tabbyml.com/docs/references/models-http-api/llamafile/)
+            [LM Studio](https://tabby.tabbyml.com/docs/references/models-http-api/lm-studio/)
+            [Mistral AI](https://tabby.tabbyml.com/docs/references/models-http-api/mistral-ai/)
+            [Ollama](https://tabby.tabbyml.com/docs/references/models-http-api/ollama/)
+            [OpenAI](https://tabby.tabbyml.com/docs/references/models-http-api/openai/)
+            [OpenRouter](https://tabby.tabbyml.com/docs/references/models-http-api/openrouter/)
+            [Perplexity AI](https://tabby.tabbyml.com/docs/references/models-http-api/perplexity/)
+            [vLLM](https://tabby.tabbyml.com/docs/references/models-http-api/vllm/)
+            [Voyage AI](https://tabby.tabbyml.com/docs/references/models-http-api/voyage-ai/)
+
+    🗺️ Roadmap
+
+🗺️ Roadmap
+
+We continuously work on updating our roadmap and we'd love to discuss those with our community. Feel encouraged to participate!
+
+    More IDE / Extensions / Interfaces
+        Slack Bot integration
+        Visual Studio Support (https://github.com/TabbyML/tabby/issues/322)
+        And more ...
+    Expand Context Providers
+        Notion
+        Google Docs
+        And more ...
+    Agentic task automation
+        Model / MCP Integration with RooCode (https://github.com/RooVetGit/Roo-Code, a fork of cline).
+    Developer experience
+        Expose API to Tabby's index.
+        Expose API to Q&A experience.
+    Better Code Search
+        Allow semantic navigation of definition / declarations
+    Enhanced organizational insight, easily identify and suggest team experts on specific questions
+
+Planning
+Q2 2025
+
+(Under construction)
+
+    ⚙️ Expose developer API to for ingest data into index.
+
+Q1 2025
+
+    🔐 LDAP Integration for SSO
+
+    🚀 Upgraded Answer Engine Experience
+        Detailed, step-by-step transparency: For example, procedures for searching through source code and extracting directory architecture.
+
+    📋 Facilitate the Discussion Threads into Knowledge Page.
+
+    📜 Git commits history integration in Context Providers.
+💻 IDE / Editor ExtensionsInstallationIntelliJ Platform
+
+IntelliJ Platform
+Tabby Plugin for IntelliJ Platform
+
+JetBrains plugins Slack Community
+
+Tabby is an AI coding assistant that can suggest multi-line code or full functions in real-time.
+
+Tabby IntelliJ Platform plugin works with all [IntelliJ Platform IDEs](https://plugins.jetbrains.com/docs/intellij/intellij-platform.html#ides-based-on-the-intellij-platform) that have build 2023.1 or later versions, such as [IDEA](https://www.jetbrains.com/idea/), [PyCharm](https://www.jetbrains.com/pycharm/), [GoLand](https://www.jetbrains.com/go/), [Android Studio](https://developer.android.com/studio), and [more](https://plugins.jetbrains.com/docs/intellij/intellij-platform.html#ides-based-on-the-intellij-platform).
+Getting Started
+
+    Set up the Tabby Server: you can build your self-hosted Tabby server following [this guide](https://tabby.tabbyml.com/docs/installation/).
+    Install Tabby plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/22379-tabby).
+    Install [Node.js](https://nodejs.org/en/download/) version 18.0 or higher.
+    Open the settings by clicking on the Tabby plugin status bar item and select Open Settings....
+        Fill in the server endpoint URL to connect the plugin to your Tabby server.
+        If you are using default port http://localhost:8080, you can skip this step.
+        If your Tabby server requires an authentication token, set your token in settings. Alternatively, you can set it in the [config file](https://tabby.tabbyml.com/docs/extensions/configurations).
+        Enter the node binary path into the designated field
+        If node binary is already accessible via your PATH environment variable, you can skip this step.
+        Remember to save the settings and restart the IDE if you made changes to this option.
+    Check the Tabby plugin status bar item, it should display a check mark if the plugin is successfully connected to the Tabby server.
+
+Troubleshooting
+
+If you encounter any problem, please check out our [troubleshooting guide](https://tabby.tabbyml.com/docs/extensions/troubleshooting).
+Development and Build
+
+To develop and build Tabby plugin, please clone [this directory](https://github.com/TabbyML/tabby/tree/main/clients/intellij) and import it into IntelliJ Idea.
+[Edit this page](https://github.com/TabbyML/tabby/edit/main/website/docs/extensions/installation/intellij.mdx)
+Previous
+Visual Studio Code
+Next
+VIM / NeoVIM
+
+    [Getting Started](https://tabby.tabbyml.com/docs/extensions/installation/intellij/#getting-started)
+    [Troubleshooting](https://tabby.tabbyml.com/docs/extensions/installation/intellij/#troubleshooting)
+    [Development and](https://tabby.tabbyml.com/docs/extensions/installation/intellij/#development-and-build)
+Archived
