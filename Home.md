@@ -188,7 +188,8 @@ Converters
 Formatters
 ----------
 
-| Tool          | Notes                                                                                                          | Repo                                            |
-| ----          | ----                                                                                                           | ----                                            |
-| ESLint plugin |                                                                                                                | https://github.com/ota-meshi/eslint-plugin-toml |
-| Taplo         | <s>Online</s> ([currently unavailable](https://github.com/tamasfe/taplo/issues/266)), CLI formatter, converter | https://taplo.tamasfe.dev/                      |
+| Tool          | Notes                                                 | Repo                                            |
+| ----          | ----                                                  | ----                                            |
+| ESLint plugin |                                                       | https://github.com/ota-meshi/eslint-plugin-toml |
+| Taplo         | CLI formatter, converter | https://taplo.tamasfe.dev/ |                                                 |
+
