@@ -84,7 +84,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                      |
-| Xojo         | https://github.com/ktekinay/Xojo-TOML/                |                                      |
+| Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                      |
 | Zig          | https://codeberg.org/Egoist/toml-zig                  |                                      |
 
 [toml11]:       https://github.com/ToruNiina/toml11
@@ -188,8 +188,8 @@ Converters
 Formatters
 ----------
 
-| Tool          | Notes                                                 | Repo                                            |
-| ----          | ----                                                  | ----                                            |
-| ESLint plugin |                                                       | https://github.com/ota-meshi/eslint-plugin-toml |
-| Taplo         | CLI formatter, converter | https://taplo.tamasfe.dev/ |                                                 |
+| Tool          | Notes                     | Repo                                            |
+| ----          | ----                      | ----                                            |
+| ESLint plugin |                           | https://github.com/ota-meshi/eslint-plugin-toml |
+| Taplo         | CLI formatter, converter  | https://taplo.tamasfe.dev                       |
 
