@@ -121,7 +121,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Erlang         | https://github.com/dozzie/toml                  |       |
 | Fortran        | https://github.com/gregfi/f_tomlc99             |       |
 | Go             | https://github.com/naoina/toml                  |       |
-| Java           | https://github.com/mwanji/toml4j                |       |
 | LabVIEW        | https://github.com/erdosmiller/lv-toml          |       |
 | Lua            | https://github.com/jonstoler/lua-toml           |       |
 | OCaml          | https://github.com/mackwic/to.ml                |       |
