@@ -61,6 +61,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
+| Odin         | https://github.com/Up05/toml_parser                   |                                      |
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Pascal       | https://github.com/ikelaiah/toml-fp                   |                                      |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
