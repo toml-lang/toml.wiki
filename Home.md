@@ -36,7 +36,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
-| Go           | https://github.com/komkom/toml                        |                                      |
 | Go           | https://github.com/pelletier/go-toml                  |                                      |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
