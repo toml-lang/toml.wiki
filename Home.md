@@ -27,6 +27,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
 | C++          | https://github.com/cktan/tomlcpp                      | binding of [tomlc99]                 |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
+| C++          | https://github.com/nullptr-0/toml                     |                                      |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                      |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                      |
@@ -168,6 +169,7 @@ Editor support
 | Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
 | Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
+| Visual Studio Code | https://github.com/nullptr-0/toml                                                         |
 
 Converters
 ----------
