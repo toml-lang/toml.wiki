@@ -86,6 +86,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                      |
 | Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                      |
 | Zig          | https://codeberg.org/Egoist/toml-zig                  |                                      |
+| Zig          | https://github.com/edqx/microwave                     |                                      |
 
 [toml11]:       https://github.com/ToruNiina/toml11
 [tomlc99]:      https://github.com/cktan/tomlc99
