@@ -20,6 +20,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | --------     | ----                                                  | -----                                |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
 | C            | https://github.com/arp242/toml-c                      |                                      |
+| C            | https://github.com/cktan/tomlc17                      | replaces [tomlc99]                   |
 | C            | https://github.com/cktan/tomlc99                      |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
@@ -89,7 +90,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Zig          | https://github.com/edqx/microwave                     |                                      |
 
 [toml11]:       https://github.com/ToruNiina/toml11
-[tomlc99]:      https://github.com/cktan/tomlc99
+[tomlc17]:      https://github.com/cktan/tomlc17
 [tomlplusplus]: https://github.com/marzer/tomlplusplus
 [tomllib]:      https://docs.python.org/3.11/library/tomllib.html
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
