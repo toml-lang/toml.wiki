@@ -91,6 +91,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 [toml11]:       https://github.com/ToruNiina/toml11
 [tomlc17]:      https://github.com/cktan/tomlc17
+[tomlc99]:      https://github.com/cktan/tomlc99
 [tomlplusplus]: https://github.com/marzer/tomlplusplus
 [tomllib]:      https://docs.python.org/3.11/library/tomllib.html
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
