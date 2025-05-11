@@ -46,6 +46,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Janet        | https://github.com/pyrmont/tomlin                     |                                      |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                      |
+| Java         | https://github.com/WasabiThumb/jtoml                  |                                      |
 | Java         | https://github.com/tomlj/tomlj                        |                                      |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
