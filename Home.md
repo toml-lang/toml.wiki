@@ -21,7 +21,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
 | C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc17                      | replaces [tomlc99]                   |
-| C            | https://github.com/cktan/tomlc99                      |                                      |
+| C            | https://github.com/cktan/tomlc99                      | obsolete.                            |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                      |
