@@ -26,7 +26,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                      |
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
-| C++          | https://github.com/cktan/tomlcpp                      | binding of [tomlc99]                 |
+| C++          | https://github.com/cktan/tomlc17                      | C++20 access methods on C library    |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
