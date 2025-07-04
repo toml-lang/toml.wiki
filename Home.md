@@ -77,6 +77,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                      |
+| Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]                 |
 | Ruby         | https://github.com/emancu/toml-rb                     |                                      |
 | Ruby         | https://github.com/fbernier/tomlrb                    |                                      |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
