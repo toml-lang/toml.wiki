@@ -199,4 +199,4 @@ Formatters
 | ----          | ----                      | ----                                            |
 | ESLint plugin |                           | https://github.com/ota-meshi/eslint-plugin-toml |
 | Taplo         | CLI formatter, converter  | https://taplo.tamasfe.dev                       |
-| Tombi         |                           | https://tombi-toml.github.io/tombi/             |
+| Tombi         | CLI, Language Server      | https://tombi-toml.github.io/tombi/             |
