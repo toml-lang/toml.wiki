@@ -163,6 +163,7 @@ Editor support
 | Editor             | Repo                                                                                      |
 | ------             | ----                                                                                      |
 | Atom               | https://github.com/atom/language-toml                                                     |
+| Emacs              | https://marketplace.visualstudio.com/items?itemName=tombi-toml.tombi                      |
 | Emacs              | https://github.com/dryman/toml-mode.el                                                    |
 | GEdit              | https://github.com/liv-dumea/toml.lang                                                    |
 | IntelliJ Family    | https://plugins.jetbrains.com/plugin/8195-toml                                            |
@@ -174,10 +175,12 @@ Editor support
 | Synwrite           | Built-in (https://cudatext.github.io/synwrite/)                                           |
 | TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
 | Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
+| Vim                | https://marketplace.visualstudio.com/items?itemName=tombi-toml.tombi                      |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
 | Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
 | Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tombi-toml.tombi                      |
 | Visual Studio Code | https://github.com/nullptr-0/toml                                                         |
+| Open VSX           | https://marketplace.visualstudio.com/items?itemName=tombi-toml.tombi                      |
 
 Converters
 ----------
