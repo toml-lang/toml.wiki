@@ -150,6 +150,7 @@ Validators
 | JavaScript | https://github.com/ota-meshi/eslint-plugin-toml          |       |
 | Python     | https://github.com/yaegassy/toml-lint                    |       |
 | Rust       | https://taplo.tamasfe.dev                                |       |
+| Rust       | https://tombi-toml.github.io/tombi/                      |       |
 
 Test suite
 ----------
@@ -175,6 +176,7 @@ Editor support
 | Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
 | Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
+| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tombi-toml.tombi                      |
 | Visual Studio Code | https://github.com/nullptr-0/toml                                                         |
 
 Converters
@@ -197,4 +199,4 @@ Formatters
 | ----          | ----                      | ----                                            |
 | ESLint plugin |                           | https://github.com/ota-meshi/eslint-plugin-toml |
 | Taplo         | CLI formatter, converter  | https://taplo.tamasfe.dev                       |
-
+| Tombi         |                           | https://tombi-toml.github.io/tombi/             |
