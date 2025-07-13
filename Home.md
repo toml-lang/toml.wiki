@@ -83,6 +83,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
 | Rust         | https://github.com/tamasfe/taplo                      |                                      |
+| Rust         | https://github.com/tombi-toml/tombi                   |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
