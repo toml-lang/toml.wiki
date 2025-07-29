@@ -163,11 +163,9 @@ Editor support
 | Editor             | Repo                                                                                      |
 | ------             | ----                                                                                      |
 | Atom               | https://github.com/atom/language-toml                                                     |
-| Emacs              | https://tombi-toml.github.io/tombi/                                                       |
 | Emacs              | https://github.com/dryman/toml-mode.el                                                    |
 | GEdit              | https://github.com/liv-dumea/toml.lang                                                    |
 | IntelliJ Family    | https://plugins.jetbrains.com/plugin/8195-toml                                            |
-| jEdit              | https://github.com/djspiewak/jedit-modes                                                  |
 | Kate               | Built-in (https://kate-editor.org/)                                                       |
 | Notepad++          | https://github.com/fireforge/toml-notepadplusplus                                         |
 | Pulsar             | Built-in (https://github.com/pulsar-edit/pulsar)                                          |
@@ -175,12 +173,10 @@ Editor support
 | Synwrite           | Built-in (https://cudatext.github.io/synwrite/)                                           |
 | TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
 | Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
-| Vim                | https://tombi-toml.github.io/tombi/                                                       |
 | Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
-| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
-| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tombi-toml.tombi                      |
 | Visual Studio Code | https://github.com/nullptr-0/toml                                                         |
-| Open VSX           | https://open-vsx.org/extension/tombi-toml/tombi                                           |
+| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
+| jEdit              | https://github.com/djspiewak/jedit-modes                                                  |
 
 Converters
 ----------
