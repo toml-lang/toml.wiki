@@ -30,6 +30,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
+| C3           | https://github.com/konimarti/toml.c3l                 |                                      |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                      |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                      |
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]                 |
