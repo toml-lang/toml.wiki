@@ -10,4 +10,4 @@ Home
 - [**Test suite**](#test-suite)
 - [**Editor support**](#editor-support)
 - [**Converters**](#converters)
-- [**Formatters**](#formatters)
+
