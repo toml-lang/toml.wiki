@@ -112,6 +112,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
+| D           | https://github.com/dlang-community/toml    |       |
 | D           | https://github.com/Kripth/toml             |       |
 | Haskell     | https://github.com/kowainik/tomland        |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
