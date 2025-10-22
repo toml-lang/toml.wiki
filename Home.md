@@ -34,6 +34,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                      |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                      |
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]                 |
+| D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
