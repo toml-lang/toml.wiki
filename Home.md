@@ -36,6 +36,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]                 |
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
+| Delphi       | https://github.com/omonien/dx.toml                    | cross-platform, no dependencies      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
