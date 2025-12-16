@@ -20,13 +20,12 @@ Please note the highest TOML version tag that your parser supports in your READM
 | --------     | ----                                                  | -----                                |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
 | C            | https://github.com/arp242/toml-c                      |                                      |
-| C            | https://github.com/cktan/tomlc17                      | replaces [tomlc99]                   |
-| C            | https://github.com/cktan/tomlc99                      | obsolete.                            |
+| C            | https://github.com/cktan/tomlc17                      |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                      |
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
-| C++          | https://github.com/cktan/tomlc17                      | C++20 access methods on C library    |
+| C++          | https://github.com/cktan/tomlc17                      |                                      |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
@@ -36,7 +35,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]                 |
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
-| Delphi       | https://github.com/omonien/dx.toml                    | cross-platform, no dependencies      |
+| Delphi       | https://github.com/omonien/dx.toml                    |                                      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
@@ -73,7 +72,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
 | PHP          | https://github.com/vanodevium/toml                    |                                      |
-| PowerShell   | https://github.com/jborean93/PSToml                   | ConvertTo-Toml ConvertFrom-Toml      |
+| PowerShell   | https://github.com/jborean93/PSToml                   |                                      |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
 | Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
 | Python       | https://github.com/python-poetry/tomlkit              |                                      |
