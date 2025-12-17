@@ -195,7 +195,7 @@ Converters
 | yj                 | https://github.com/sclevine/yj               | between YAML, TOML, JSON, and HCL               |
 
 Formatters
-----------
+-----------
 
 | Tool          | Notes                     | Repo                                            |
 | ----          | ----                      | ----                                            |
