@@ -84,8 +84,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Ruby         | https://github.com/fbernier/tomlrb                    |                                      |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
-| Rust         | https://github.com/tamasfe/taplo                      |                                      |
-| Rust         | https://github.com/tombi-toml/tombi                   |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
@@ -102,24 +100,16 @@ Please note the highest TOML version tag that your parser supports in your READM
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 [sjl]:          https://docs.julialang.org/en/v1/stdlib/TOML/
 
-### TOML v1.0.0-rc.1
-
-| Language   | Repo                                 | Notes |
-| --------   | ----                                 | ----- |
-| Pascal     | https://github.com/genericptr/fpTOML |       |
-
 ### TOML v0.5.0
 
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
+| Crystal     | https://github.com/manastech/crystal-toml  |       |
 | D           | https://github.com/dlang-community/toml    |       |
 | D           | https://github.com/Kripth/toml             |       |
 | Haskell     | https://github.com/kowainik/tomland        |       |
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
-| Python      | https://github.com/uiri/toml               |       |
-| Rust        | https://github.com/dtolnay/basic-toml      |       |
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
-| Zig         | https://github.com/aeronavery/zig-toml     |       |
 
 ### TOML v0.4.0
 
@@ -127,20 +117,10 @@ Please note the highest TOML version tag that your parser supports in your READM
 | --------       | ----                                            | ----- |
 | CHICKEN Scheme | https://github.com/caolan/chicken-toml          |       |
 | Clojure        | https://github.com/lantiga/clj-toml             |       |
-| Common Lisp    | https://github.com/sgarciac/sawyer              |       |
-| Crystal        | https://github.com/manastech/crystal-toml       |       |
-| Erlang         | https://github.com/dozzie/toml                  |       |
-| Fortran        | https://github.com/gregfi/f_tomlc99             |       |
-| Go             | https://github.com/naoina/toml                  |       |
 | LabVIEW        | https://github.com/erdosmiller/lv-toml          |       |
-| Lua            | https://github.com/jonstoler/lua-toml           |       |
 | OCaml          | https://github.com/mackwic/to.ml                |       |
-| PHP            | https://github.com/betrixed/Toml-Pun8           |       |
-| PHP            | https://github.com/leonelquinteros/php-toml.git |       |
-| PHP            | https://github.com/yosymfony/toml               |       |
 | Raku           | https://github.com/atweiden/config-toml         |       |
 | Scala          | https://github.com/jvican/stoml                 |       |
-| Swift          | https://github.com/jdfergason/swift-toml        |       |
 
 Validators
 ----------
@@ -195,7 +175,7 @@ Converters
 | yj                 | https://github.com/sclevine/yj               | between YAML, TOML, JSON, and HCL               |
 
 Formatters
------------
+----------
 
 | Tool          | Notes                     | Repo                                            |
 | ----          | ----                      | ----                                            |
