@@ -2,6 +2,7 @@ Home
 ====
 - [**Rules**](#rules)
 - [**Implementations**](#implementations)
+  - [TOML v1.1.0](#toml-v110)
   - [TOML v1.0.0](#toml-v100)
   - [TOML v0.5.0](#toml-v050)
   - [TOML v0.4.0](#toml-v040)

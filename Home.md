@@ -14,6 +14,12 @@ Implementations
 If you have an implementation, add it to this list!
 Please note the highest TOML version tag that your parser supports in your README.
 
+### TOML v1.1.0
+
+| Language     | Repo                                                  | Notes                                |
+| --------     | ----                                                  | -----                                |
+| Go           | https://github.com/BurntSushi/toml                    |                                      |
+
 ### TOML v1.0.0
 
 | Language     | Repo                                                  | Notes                                |
@@ -39,7 +45,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
-| Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Go           | https://github.com/pelletier/go-toml                  |                                      |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
