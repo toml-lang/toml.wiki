@@ -19,8 +19,10 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
 | C            | https://github.com/arp242/toml-c                      |                                      |
+| C++          | https://github.com/ToruNiina/toml11                   |                                      |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
+| Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
 ### TOML v1.0.0
@@ -32,7 +34,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                      |
-| C++          | https://github.com/ToruNiina/toml11                   |                                      |
 | C++          | https://github.com/cktan/tomlc17                      |                                      |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
@@ -46,7 +47,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Delphi       | https://github.com/pyscripter/toml-delphi             |                                      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
-| Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Go           | https://github.com/pelletier/go-toml                  |                                      |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
