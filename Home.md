@@ -18,7 +18,9 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
+| C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
+| Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
 ### TOML v1.0.0
 
@@ -34,7 +36,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C++          | https://github.com/cktan/tomlc17                      |                                      |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
-| C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                      |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                      |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                      |
@@ -42,6 +43,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
 | Delphi       | https://github.com/omonien/dx.toml                    |                                      |
+| Delphi       | https://github.com/pyscripter/toml-delphi             |                                      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
@@ -89,7 +91,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Ruby         | https://github.com/fbernier/tomlrb                    |                                      |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
-| Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                      |
