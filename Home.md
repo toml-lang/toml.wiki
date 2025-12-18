@@ -18,6 +18,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
+| C            | https://github.com/arp242/toml-c                      |                                      |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
@@ -27,7 +28,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
-| C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc17                      |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
