@@ -25,6 +25,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Java         | https://github.com/WasabiThumb/jtoml                  | Contains ``jtoml-kotlin`` for Kotlin |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
+| Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 
 ### TOML v1.0.0
 
@@ -83,6 +84,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
 | Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
 | Python       | https://github.com/python-poetry/tomlkit              |                                      |
+| Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                      |
@@ -105,6 +107,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 [tomllib]:      https://docs.python.org/3.11/library/tomllib.html
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 [sjl]:          https://docs.julialang.org/en/v1/stdlib/TOML/
+[toml_rs]:      https://github.com/toml-rs/toml
 
 ### TOML v0.5.0
 
