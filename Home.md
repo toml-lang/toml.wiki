@@ -24,6 +24,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Java         | https://github.com/WasabiThumb/jtoml                  | Contains ``jtoml-kotlin`` for Kotlin |
+| Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
@@ -69,7 +70,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Kotlin       | https://github.com/valderman/4koma                    |                                      |
 | Kotlin       | https://github.com/akuleshov7/ktoml                   |                                      |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
-| Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
