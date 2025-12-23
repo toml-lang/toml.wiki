@@ -23,6 +23,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
+| Haskell      | https://github.com/glguy/toml-parser                  |                                      |
 | Java         | https://github.com/WasabiThumb/jtoml                  | Contains ``jtoml-kotlin`` for Kotlin |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
@@ -54,7 +55,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Go           | https://github.com/pelletier/go-toml                  |                                      |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                      |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                      |
-| Haskell      | https://github.com/glguy/toml-parser                  |                                      |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                      |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                      |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
