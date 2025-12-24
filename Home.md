@@ -14,6 +14,8 @@ Implementations
 If you have an implementation, add it to this list!
 Please note the highest TOML version tag that your parser supports in your README.
 
+See [Old.md](Old.md) for a list of old unmaintained implementations.
+
 ### TOML v1.1.0
 
 | Language     | Repo                                                  | Notes                                |
@@ -24,7 +26,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
-| Java         | https://github.com/WasabiThumb/jtoml                  | Contains ``jtoml-kotlin`` for Kotlin |
+| Java         | https://github.com/WasabiThumb/jtoml                  | Contains `jtoml-kotlin` for Kotlin   |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
