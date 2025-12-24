@@ -27,6 +27,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 | Java         | https://github.com/WasabiThumb/jtoml                  | Contains ``jtoml-kotlin`` for Kotlin |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
+| OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
@@ -126,7 +127,6 @@ Please note the highest TOML version tag that your parser supports in your READM
 | CHICKEN Scheme | https://github.com/caolan/chicken-toml          |       |
 | Clojure        | https://github.com/lantiga/clj-toml             |       |
 | LabVIEW        | https://github.com/erdosmiller/lv-toml          |       |
-| OCaml          | https://github.com/mackwic/to.ml                |       |
 | Raku           | https://github.com/atweiden/config-toml         |       |
 | Scala          | https://github.com/jvican/stoml                 |       |
 
