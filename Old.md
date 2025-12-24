@@ -10,27 +10,27 @@ There is a bit of a vague heuristic to this, but generally the main list should
 only list implementations that are useful to use today. An old TOML 0.4
 implementation is better than no TOML implementation.
 
-### TOML v1.0.0
+### TOML 1.0
 
 | Language | Repo                             |
 | -------- | ----                             |
 | C        | https://github.com/cktan/tomlc99 |
 | Go       | https://github.com/komkom/toml   |
 
-### TOML v1.0.0-rc2
+### TOML 1.0-rc2
 
 | Language | Repo                             |
 | -------- | ----                             |
 | Zig      | https://github.com/jmuk/zig-toml |
 
-### TOML v1.0.0-rc1
+### TOML 1.0-rc1
 
 | Language   | Repo                                 |
 | --------   | ----                                 |
 | JavaScript | https://github.com/iarna/iarna-toml  |
 | Pascal     | https://github.com/genericptr/fpTOML |
 
-### TOML v0.5.0
+### TOML 0.5
 
 | Language   | Repo                                      |
 | --------   | ----                                      |
@@ -48,7 +48,7 @@ implementation is better than no TOML implementation.
 | Wren       | https://github.com/datatypevoid/wren-toml |
 | Zig        | https://github.com/aeronavery/zig-toml    |
 
-### TOML v0.4.0
+### TOML 0.4
 
 | Language    | Repo                                            |
 | --------    | ----                                            |
@@ -75,7 +75,7 @@ implementation is better than no TOML implementation.
 | Python      | https://github.com/avakar/pytoml                |
 | Swift       | https://github.com/jdfergason/swift-toml        |
 
-### v0.2.0 compliant
+### TOML 0.2
 
 | Language   | Repo                                    |
 | --------   | ----                                    |
@@ -85,7 +85,7 @@ implementation is better than no TOML implementation.
 | PHP        | https://github.com/zidizei/toml-php     |
 | Racket     | https://github.com/greghendershott/toml |
 
-### v0.1.0 compliant
+### TOML 0.1
 
 | Language    | Repo                                   |
 | --------    | ----                                   |
@@ -97,7 +97,7 @@ implementation is better than no TOML implementation.
 | JavaScript  | https://github.com/ricardobeat/toml.js |
 | Python      | https://github.com/hit9/toml.py        |
 
-### Unknown (or pre-v0.1.0)
+### Unknown (or pre-0.1)
 
 | Language    | Repo                                             |
 | --------    | ----                                             |

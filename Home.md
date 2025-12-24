@@ -16,7 +16,7 @@ Please note the highest TOML version tag that your parser supports in your READM
 
 See [Old](Old) for a list of old unmaintained implementations.
 
-### TOML v1.1.0
+### TOML 1.1
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
@@ -33,7 +33,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
-### TOML v1.0.0
+### TOML 1.0
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
@@ -111,7 +111,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 [sjl]:          https://docs.julialang.org/en/v1/stdlib/TOML/
 [toml_rs]:      https://github.com/toml-rs/toml
 
-### TOML v0.5.0
+### TOML 0.5
 
 | Language    | Repo                                       | Notes |
 | --------    | ----                                       | ----- |
@@ -122,7 +122,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Nim         | https://github.com/NimParsers/parsetoml    |       |
 | Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
 
-### TOML v0.4.0
+### TOML 0.4
 
 | Language       | Repo                                            | Notes |
 | --------       | ----                                            | ----- |
