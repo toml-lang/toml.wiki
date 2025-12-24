@@ -23,7 +23,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc17                      |                                      |
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
-| C++          | https://github.com/cktan/tomlc17                      | Interface on top of [toml-c17]       |
+| C++          | https://github.com/cktan/tomlc17                      | Interface on top of [tomlc17]       |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
