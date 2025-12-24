@@ -14,7 +14,7 @@ Implementations
 If you have an implementation, add it to this list!
 Please note the highest TOML version tag that your parser supports in your README.
 
-See [Old.md](Old.md) for a list of old unmaintained implementations.
+See [Old](Old) for a list of old unmaintained implementations.
 
 ### TOML v1.1.0
 
