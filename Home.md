@@ -23,7 +23,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc17                      |                                      |
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
-| C++          | https://github.com/cktan/tomlc17                      | Interface on top of [tomlc17]       |
+| C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]                 |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
@@ -35,19 +35,14 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
-[tomlc17]:      https://github.com/cktan/tomlc17
-
-
 ### TOML 1.0
 
 | Language     | Repo                                                  | Notes                                |
 | --------     | ----                                                  | -----                                |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
-| C            | https://github.com/cktan/tomlc17                      |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                      |
-| C++          | https://github.com/cktan/tomlc17                      |                                      |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                      |
