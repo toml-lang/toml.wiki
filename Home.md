@@ -51,7 +51,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                      |
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]                 |
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                      |
-| Dart         | https://github.com/just95/toml.dart                   |                                      |
 | Delphi       | https://github.com/omonien/dx.toml                    |                                      |
 | Delphi       | https://github.com/pyscripter/toml-delphi             |                                      |
 | Erlang       | https://github.com/filmor/tomerl                      |                                      |
