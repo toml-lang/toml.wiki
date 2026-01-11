@@ -33,6 +33,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
+| Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
@@ -86,7 +87,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | PHP          | https://github.com/vanodevium/toml                    |                                      |
 | PowerShell   | https://github.com/jborean93/PSToml                   |                                      |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
-| Python       | https://github.com/hukkin/tomli                       | included in Python 3.11 as [tomllib] |
 | Python       | https://github.com/python-poetry/tomlkit              |                                      |
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
