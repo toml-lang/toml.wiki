@@ -75,6 +75,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
+| Mojo         | https://github.com/databooth/mojo-toml                |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
 | Odin         | https://github.com/Up05/toml_parser                   |                                      |
