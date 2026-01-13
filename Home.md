@@ -64,30 +64,31 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                      |
 | Java         | https://github.com/tomlj/tomlj                        |                                      |
-| JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
 | JavaScript   | https://github.com/LongTengDao/j-toml                 |                                      |
+| JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
 | JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                      |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                      |
 | JavaScript   | https://jsr.io/@std/toml                              | Monorepo: https://github.com/denoland/std |
 | Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML][sjl] |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                      |
-| Kotlin       | https://github.com/valderman/4koma                    |                                      |
 | Kotlin       | https://github.com/akuleshov7/ktoml                   |                                      |
+| Kotlin       | https://github.com/valderman/4koma                    |                                      |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]               |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Mojo         | https://github.com/databooth/mojo-toml                |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
+| OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
 | Odin         | https://github.com/Up05/toml_parser                   |                                      |
-| OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
+| PHP          | https://github.com/vanodevium/toml                    |                                      |
 | Pascal       | https://github.com/ikelaiah/toml-fp                   |                                      |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
-| PHP          | https://github.com/vanodevium/toml                    |                                      |
 | PowerShell   | https://github.com/jborean93/PSToml                   |                                      |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
 | Python       | https://github.com/python-poetry/tomlkit              |                                      |
+| Python       | https://github.com/samuelcolvin/rtoml                 |                                      |
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                      |
