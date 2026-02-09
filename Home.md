@@ -98,6 +98,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ruby         | https://github.com/fbernier/tomlrb                    |                                      |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
+| SML          | https://github.com/minoki/sml-toml                    |                                      |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                      |
