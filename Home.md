@@ -33,6 +33,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | JavaScript   | https://github.com/DecimalTurn/toml-patch             |                                      |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
+| mruby        | https://github.com/Asmod4n/mruby-toml                 | binding of [toml11]                  |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
 | Python       | https://github.com/hukkin/tomli                       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
