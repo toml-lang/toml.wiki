@@ -79,6 +79,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]            |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                      |
 | Mojo         | https://github.com/databooth/mojo-toml                |                                      |
+| MoonBit      | https://github.com/moonbit-community/toml-parser      |                                      |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                      |
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
