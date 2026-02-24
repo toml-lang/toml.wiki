@@ -22,6 +22,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | --------     | ----                                                  | -----                                |
 | C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc17                      |                                      |
+| C#           | https://github.com/renestein/RStein.TOML_P            |                                      |
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]                 |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
