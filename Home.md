@@ -31,14 +31,15 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
 | Java         | https://github.com/WasabiThumb/jtoml                  | Contains `jtoml-kotlin` for Kotlin   |
-| JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
-| JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                      |
 | JavaScript   | https://github.com/DecimalTurn/toml-patch             |                                      |
+| JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                      |
+| JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                      |
 | mruby        | https://github.com/Asmod4n/mruby-toml                 | binding of [toml11]                  |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
 | Python       | https://github.com/hukkin/tomli                       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
+| Ruby         | https://github.com/mame/perfect_toml                  |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
 
 ### TOML 1.0
@@ -101,7 +102,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ruby         | https://github.com/emancu/toml-rb                     |                                      |
 | Ruby         | https://github.com/fbernier/tomlrb                    |                                      |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
-| Ruby         | https://github.com/mame/perfect_toml                  |                                      |
 | SML          | https://github.com/minoki/sml-toml                    |                                      |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
