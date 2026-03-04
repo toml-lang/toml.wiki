@@ -23,6 +23,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C            | https://github.com/arp242/toml-c                      |                                      |
 | C            | https://github.com/cktan/tomlc17                      |                                      |
 | C#           | https://github.com/renestein/RStein.TOML_P            |                                      |
+| C#           | https://github.com/xoofx/Tomlyn                       |                                      |
 | C++          | https://github.com/ToruNiina/toml11                   |                                      |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]                 |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
@@ -49,7 +50,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                      |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                      |
 | C#           | https://github.com/dezhidki/Tommy                     |                                      |
-| C#           | https://github.com/xoofx/Tomlyn                       |                                      |
 | C++          | https://github.com/marzer/tomlplusplus                |                                      |
 | C++          | https://github.com/nullptr-0/toml                     |                                      |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                      |
