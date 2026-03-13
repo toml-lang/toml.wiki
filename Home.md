@@ -28,6 +28,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]                 |
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
+| Delphi       | https://github.com/SilenceCCF/DelphiTOML              |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
