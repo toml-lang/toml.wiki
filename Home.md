@@ -29,6 +29,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
 | Delphi       | https://github.com/SilenceCCF/DelphiTOML              |                                      |
+| Emacs Lisp   | https://github.com/gongo/emacs-toml                   | Parse only                           |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
