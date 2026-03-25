@@ -41,6 +41,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | mruby        | https://github.com/Asmod4n/mruby-toml                 | binding of [toml11]                  |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
 | PHP          | https://github.com/PetalBranch/toml                   |                                      |
+| PHP          | https://github.com/php-collective/toml                |                                      |
 | Python       | https://github.com/hukkin/tomli                       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
