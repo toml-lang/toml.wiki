@@ -29,11 +29,11 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++/Qt5/Qt6  | https://github.com/erbsland-dev/erbsland-qt-toml      |                                      |
 | Dart         | https://github.com/just95/toml.dart                   |                                      |
 | Delphi       | https://github.com/SilenceCCF/DelphiTOML              |                                      |
-| Emacs Lisp   | https://github.com/gongo/emacs-toml                   | Parse only                           |
+| Emacs Lisp   | https://github.com/gongo/emacs-toml                   |                                      |
 | Go           | https://github.com/BurntSushi/toml                    |                                      |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                      |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                      |
-| Java         | https://github.com/WasabiThumb/jtoml                  | Contains `jtoml-kotlin` for Kotlin   |
+| Java         | https://github.com/WasabiThumb/jtoml                  | Contains `jtoml-kotlin`              |
 | JavaScript   | https://github.com/DecimalTurn/toml-patch             |                                      |
 | JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                      |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                      |
@@ -45,7 +45,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/hukkin/tomli                       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
-| Rust         | https://github.com/toml-rs/toml                       | Contains both `toml` for serde and `toml_edit` for modifications |
+| Rust         | https://github.com/toml-rs/toml                       | Contains `toml` and `toml_edit`      |
 
 ### TOML 1.0
 
