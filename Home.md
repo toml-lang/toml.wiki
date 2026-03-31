@@ -77,6 +77,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                      |
 | JavaScript   | https://jsr.io/@std/toml                              | Monorepo: https://github.com/denoland/std |
+| JavaScript   | https://github.com/BinaryMuse/toml-node               |                                      |
 | Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML][sjl] |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                      |
 | Kotlin       | https://github.com/akuleshov7/ktoml                   |                                      |
