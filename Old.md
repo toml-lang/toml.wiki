@@ -64,7 +64,6 @@ implementation is better than no TOML implementation.
 | Haskell     | https://github.com/cies/htoml                   |
 | Java        | https://github.com/TheElectronWill/TOML-javalib |
 | Java        | https://github.com/mwanji/toml4j                |
-| JavaScript  | https://github.com/BinaryMuse/toml-node         |
 | JavaScript  | https://github.com/jakwings/toml-j0.4           |
 | Lua         | https://github.com/jonstoler/lua-toml           |
 | OCaml       | https://github.com/mackwic/to.ml                |
