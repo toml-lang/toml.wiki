@@ -43,8 +43,10 @@ See [Old](Old) for a list of old unmaintained implementations.
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                      |
 | PHP          | https://github.com/PetalBranch/toml                   |                                      |
 | PHP          | https://github.com/php-collective/toml                |                                      |
+| PHP          | https://github.com/vanodevium/toml                    |                                      |
 | Python       | https://github.com/hukkin/tomli                       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
+| Python       | https://github.com/python-poetry/tomlkit              |                                      |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains `toml` and `toml_edit`      |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
@@ -90,14 +92,12 @@ See [Old](Old) for a list of old unmaintained implementations.
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                      |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]                  |
 | Odin         | https://github.com/Up05/toml_parser                   |                                      |
-| PHP          | https://github.com/vanodevium/toml                    |                                      |
 | Pascal       | https://github.com/ikelaiah/toml-fp                   |                                      |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                      |
 | PowerShell   | https://github.com/jborean93/PSToml                   |                                      |
 | Python       | https://docs.python.org/3/library/tomllib.html        | Python 3.11 and newer                |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]            |
-| Python       | https://github.com/python-poetry/tomlkit              |                                      |
 | Python       | https://github.com/samuelcolvin/rtoml                 |                                      |
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
