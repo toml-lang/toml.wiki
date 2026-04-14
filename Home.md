@@ -47,6 +47,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/hukkin/tomli                       |                                      |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]                 |
 | Python       | https://github.com/python-poetry/tomlkit              |                                      |
+| Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                      |
 | Rust         | https://github.com/toml-rs/toml                       | Contains `toml` and `toml_edit`      |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                      |
@@ -102,7 +103,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]            |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                      |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                      |
-| Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]                 |
 | Ruby         | https://github.com/emancu/toml-rb                     |                                      |
 | Ruby         | https://github.com/fbernier/tomlrb                    |                                      |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]                 |
