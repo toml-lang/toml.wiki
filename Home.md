@@ -110,7 +110,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]            |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                      |
 | Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                      |
-| Zig          | https://codeberg.org/Egoist/toml-zig                  |                                      |
 | Zig          | https://github.com/edqx/microwave                     |                                      |
 
 [toml11]:       https://github.com/ToruNiina/toml11

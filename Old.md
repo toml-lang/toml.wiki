@@ -20,6 +20,7 @@ useful.
 | Go         | https://github.com/komkom/toml         |
 | JavaScript | https://github.com/LongTengDao/j-toml  |
 | JavaScript | https://github.com/huan231/toml-nodejs |
+| Zig        | https://codeberg.org/Egoist/toml-zig   |
 
 ### TOML 1.0-rc2
 
