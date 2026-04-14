@@ -8,6 +8,5 @@ Home
   - [TOML 0.4](#toml-04)
 - [**Validators**](#validators)
 - [**Test suite**](#test-suite)
-- [**Editor support**](#editor-support)
 - [**Converters**](#converters)
 - [**Formatters**](#formatters)
