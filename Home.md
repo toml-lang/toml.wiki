@@ -75,8 +75,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                      |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                      |
 | Java         | https://github.com/tomlj/tomlj                        |                                      |
-| JavaScript   | https://github.com/LongTengDao/j-toml                 |                                      |
-| JavaScript   | https://github.com/huan231/toml-nodejs                |                                      |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                      |
 | JavaScript   | https://jsr.io/@std/toml                              | Monorepo: https://github.com/denoland/std |
 | Julia        | https://github.com/JuliaLang/TOML.jl                  | included in Julia 1.6 as [TOML][sjl] |

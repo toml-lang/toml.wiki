@@ -7,15 +7,19 @@ Only add things here if:
 3. See relatively little use in current applications (compared to the newer ones).
 
 There is a bit of a vague heuristic to this, but generally the main list should
-only list implementations that are useful to use today. An old TOML 0.4
-implementation is better than no TOML implementation.
+only list implementations that are useful to use today. If a language only has
+an old TOML 0.4 implementation then that's better than no TOML implementation,
+but if there's a newer implementation than the old one is typically not very
+useful.
 
 ### TOML 1.0
 
-| Language | Repo                             |
-| -------- | ----                             |
-| C        | https://github.com/cktan/tomlc99 |
-| Go       | https://github.com/komkom/toml   |
+| Language   | Repo                                   |
+| --------   | ----                                   |
+| C          | https://github.com/cktan/tomlc99       |
+| Go         | https://github.com/komkom/toml         |
+| JavaScript | https://github.com/LongTengDao/j-toml  |
+| JavaScript | https://github.com/huan231/toml-nodejs |
 
 ### TOML 1.0-rc2
 
