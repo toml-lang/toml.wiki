@@ -162,27 +162,6 @@ Test suite
 
 - Language agnostic test suite - https://github.com/toml-lang/toml-test
 
-Editor support
---------------
-
-| Editor             | Repo                                                                                      |
-| ------             | ----                                                                                      |
-| Atom               | https://github.com/atom/language-toml                                                     |
-| Emacs              | https://github.com/dryman/toml-mode.el                                                    |
-| GEdit              | https://github.com/liv-dumea/toml.lang                                                    |
-| IntelliJ Family    | https://plugins.jetbrains.com/plugin/8195-toml                                            |
-| Kate               | Built-in (https://kate-editor.org/)                                                       |
-| Notepad++          | https://github.com/fireforge/toml-notepadplusplus                                         |
-| Pulsar             | Built-in (https://github.com/pulsar-edit/pulsar)                                          |
-| Sublime Text 3     | https://github.com/jasonwilliams/sublime_toml_highlighting                                |
-| Synwrite           | Built-in (https://cudatext.github.io/synwrite/)                                           |
-| TextMate           | https://github.com/textmate/toml.tmbundle                                                 |
-| Vim                | https://github.com/cespare/vim-toml (included since Vim 8.2.3519 or Neovim 0.6.0)         |
-| Visual Studio      | https://marketplace.visualstudio.com/items?itemName=MadsKristensen.SyntaxHighlightingPack |
-| Visual Studio Code | https://github.com/nullptr-0/toml                                                         |
-| Visual Studio Code | https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml              |
-| jEdit              | https://github.com/djspiewak/jedit-modes                                                  |
-
 Converters
 ----------
 
