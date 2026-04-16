@@ -14,14 +14,14 @@ useful.
 
 ### TOML 1.0
 
-| Language   | Repo                                   | |
-| --------   | ----                                   | |
-| C          | https://github.com/cktan/tomlc99       | |
-| Go         | https://github.com/komkom/toml         | |
-| JavaScript | https://github.com/LongTengDao/j-toml  | |
-| JavaScript | https://github.com/huan231/toml-nodejs | |
+| Language   | Repo                                   | Notes |
+| --------   | ----                                   | ----- |
+| C          | https://github.com/cktan/tomlc99       |       |
+| Go         | https://github.com/komkom/toml         |       |
+| JavaScript | https://github.com/LongTengDao/j-toml  |       |
+| JavaScript | https://github.com/huan231/toml-nodejs |       |
 | Julia      | https://github.com/JuliaLang/TOML.jl   | included in Julia stdlib since 1.6 |
-| Zig        | https://codeberg.org/Egoist/toml-zig   | |
+| Zig        | https://codeberg.org/Egoist/toml-zig   |       |
 
 ### TOML 1.0-rc2
 
