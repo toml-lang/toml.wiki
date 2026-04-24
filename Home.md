@@ -46,7 +46,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | PHP          | https://github.com/PetalBranch/toml                   |                                 |
 | PHP          | https://github.com/php-collective/toml                |                                 |
 | PHP          | https://github.com/vanodevium/toml                    |                                 |
-| Python       | https://github.com/hukkin/tomli                       |                                 |
+| Python       | https://github.com/hukkin/tomli                       | included in Python as [tomllib] |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]            |
 | Python       | https://github.com/python-poetry/tomlkit              |                                 |
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
@@ -97,7 +97,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]            |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                 |
 | PowerShell   | https://github.com/jborean93/PSToml                   |                                 |
-| Python       | https://docs.python.org/3/library/tomllib.html        | Python 3.11 and newer           |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]       |
 | Python       | https://github.com/samuelcolvin/rtoml                 |                                 |
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]       |
