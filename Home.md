@@ -22,6 +22,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | --------     | ----                                                  | -----                           |
 | C            | https://github.com/arp242/toml-c                      |                                 |
 | C            | https://github.com/cktan/tomlc17                      |                                 |
+| C#           | https://github.com/prozolic/CsToml                    |                                 |
 | C#           | https://github.com/renestein/RStein.TOML_P            |                                 |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                 |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
@@ -59,8 +60,8 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Language     | Repo                                                  | Notes                           |
 | --------     | ----                                                  | -----                           |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                 |
-| C#           | https://github.com/SamboyCoding/Tomlet                |                                 |
 | C#           | https://github.com/dezhidki/Tommy                     |                                 |
+| C#           | https://github.com/SamboyCoding/Tomlet                |                                 |
 | C++          | https://github.com/marzer/tomlplusplus                |                                 |
 | C++          | https://github.com/nullptr-0/toml                     |                                 |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                 |
@@ -70,8 +71,10 @@ See [Old](Old) for a list of old unmaintained implementations.
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                 |
 | Delphi       | https://github.com/omonien/dx.toml                    |                                 |
 | Delphi       | https://github.com/pyscripter/toml-delphi             |                                 |
+| Elixir       | https://github.com/bitwalker/toml-elixir              |                                 |
 | Erlang       | https://github.com/filmor/tomerl                      |                                 |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                 |
+| Gleam        | https://github.com/lpil/tom                           |                                 |
 | Go           | https://github.com/pelletier/go-toml                  |                                 |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
@@ -82,16 +85,16 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Java         | https://github.com/tomlj/tomlj                        |                                 |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                 |
 | JavaScript   | https://jsr.io/@std/toml                              |                                 |
+| Kotlin       | https://github.com/orchestr7/ktoml                    |                                 |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                 |
-| Kotlin       | https://github.com/akuleshov7/ktoml                   |                                 |
 | Kotlin       | https://github.com/valderman/4koma                    |                                 |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]          |
 | Lua          | https://github.com/LebJe/toml.lua                     | binding of [tomlplusplus]       |
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                 |
 | Mojo         | https://github.com/databooth/mojo-toml                |                                 |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                 |
-| OCaml        | https://github.com/dmbaturin/otoml                    |                                 |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]             |
+| OCaml        | https://github.com/dmbaturin/otoml                    |                                 |
 | Odin         | https://github.com/Up05/toml_parser                   |                                 |
 | Pascal       | https://github.com/ikelaiah/toml-fp                   |                                 |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]            |
@@ -107,9 +110,11 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]            |
 | SML          | https://github.com/minoki/sml-toml                    |                                 |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]       |
+| Swift        | https://github.com/mattt/swift-toml                   | binding of [tomlplusplus]       |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                 |
 | Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                 |
 | Zig          | https://github.com/edqx/microwave                     |                                 |
+| Zig          | https://github.com/sam701/zig-toml                    |                                 |
 
 [toml11]:       https://github.com/ToruNiina/toml11
 [tomlc17]:      https://github.com/cktan/tomlc17
@@ -121,14 +126,14 @@ See [Old](Old) for a list of old unmaintained implementations.
 
 ### TOML 0.5
 
-| Language    | Repo                                       | Notes |
-| --------    | ----                                       | ----- |
-| Crystal     | https://github.com/manastech/crystal-toml  |       |
-| D           | https://github.com/dlang-community/toml    |       |
-| D           | https://github.com/Kripth/toml             |       |
-| Haskell     | https://github.com/kowainik/tomland        |       |
-| Nim         | https://github.com/NimParsers/parsetoml    |       |
-| Smalltalk   | https://github.com/DraagrenKirneh/TOML     |       |
+| Language    | Repo                                         | Notes |
+| --------    | ----                                         | ----- |
+| Crystal     | https://github.com/crystal-community/toml.cr |       |
+| D           | https://github.com/dlang-community/toml      |       |
+| D           | https://github.com/Kripth/toml               |       |
+| Haskell     | https://github.com/kowainik/tomland          |       |
+| Nim         | https://github.com/NimParsers/parsetoml      |       |
+| Smalltalk   | https://github.com/DraagrenKirneh/TOML       |       |
 
 ### TOML 0.4
 
