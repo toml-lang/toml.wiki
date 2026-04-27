@@ -34,6 +34,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Go           | https://github.com/BurntSushi/toml                    |                                 |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                 |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
+| Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
 | Java         | https://github.com/WasabiThumb/jtoml                  | contains `jtoml-kotlin`         |
 | JavaScript   | https://github.com/BinaryMuse/toml-node               |                                 |
 | JavaScript   | https://github.com/DecimalTurn/toml-patch             |                                 |
