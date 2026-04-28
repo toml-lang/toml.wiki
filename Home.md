@@ -79,7 +79,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Go           | https://github.com/pelletier/go-toml                  |                                 |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
-| Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                 |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                 |
