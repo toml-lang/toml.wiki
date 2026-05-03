@@ -55,6 +55,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ruby         | https://github.com/mame/perfect_toml                  |                                 |
 | Rust         | https://github.com/toml-rs/toml                       | contains `toml` and `toml_edit` |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                 |
+| Zig          | https://github.com/eneskemalergin/z-toml              |                                 |
 
 ### TOML 1.0
 
