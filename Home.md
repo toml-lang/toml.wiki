@@ -28,6 +28,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
 | C++          | https://github.com/ToruNiina/toml11                   |                                 |
 | C++/Qt       | https://github.com/erbsland-dev/erbsland-qt-toml      |                                 |
+| CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
 | Dart         | https://github.com/just95/toml.dart                   |                                 |
 | Delphi       | https://github.com/SilenceCCF/DelphiTOML              |                                 |
 | Emacs Lisp   | https://github.com/gongo/emacs-toml                   |                                 |
@@ -70,6 +71,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++          | https://github.com/nullptr-0/toml                     |                                 |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                 |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                 |
+| CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                 |
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]            |
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                 |
