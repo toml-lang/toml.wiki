@@ -71,7 +71,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++          | https://github.com/nullptr-0/toml                     |                                 |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                 |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                 |
-| CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
 | Common Lisp  | https://github.com/sheepduke/clop                     |                                 |
 | Crystal      | https://github.com/syeopite/ctoml-cr                  | binding of [tomlc99]            |
 | D            | https://gitlab.com/andrej-petrovic/toml-foolery       |                                 |
