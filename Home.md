@@ -57,7 +57,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                 |
 | Rust         | https://github.com/toml-rs/toml                       | contains `toml` and `toml_edit` |
-| Scala        | https://github.com/edadma/toml                        | Scala 3; JVM / Scala.js / Native|
+| Scala        | https://github.com/edadma/toml                        |                                 |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                 |
 | Zig          | https://github.com/eneskemalergin/z-toml              |                                 |
 
