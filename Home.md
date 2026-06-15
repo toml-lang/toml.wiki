@@ -36,6 +36,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                 |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
+| Java         | https://github.com/FasterXML/jackson-dataformats-text |                                 |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                 |
 | Java         | https://github.com/WasabiThumb/jtoml                  | contains `jtoml-kotlin`         |
 | JavaScript   | https://github.com/BinaryMuse/toml-node               |                                 |
@@ -61,6 +62,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Scala        | https://github.com/edadma/toml                        |                                 |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                 |
 | Zig          | https://github.com/eneskemalergin/z-toml              |                                 |
+| Zig          | https://github.com/sam701/zig-toml                    |                                 |
 
 ### TOML 1.0
 
@@ -86,7 +88,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
-| Java         | https://github.com/FasterXML/jackson-dataformats-text |                                 |
 | Java         | https://github.com/tomlj/tomlj                        |                                 |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                 |
 | JavaScript   | https://jsr.io/@std/toml                              |                                 |
@@ -119,7 +120,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                 |
 | Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                 |
 | Zig          | https://github.com/edqx/microwave                     |                                 |
-| Zig          | https://github.com/sam701/zig-toml                    |                                 |
 
 [toml11]:       https://github.com/ToruNiina/toml11
 [tomlc17]:      https://github.com/cktan/tomlc17
