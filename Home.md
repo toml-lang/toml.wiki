@@ -27,6 +27,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C#           | https://github.com/xoofx/Tomlyn                       |                                 |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
 | C++          | https://github.com/ToruNiina/toml11                   |                                 |
+| C++          | https://github.com/stephenberry/glaze                 |
 | C++/Qt       | https://github.com/erbsland-dev/erbsland-qt-toml      |                                 |
 | CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
 | Dart         | https://github.com/just95/toml.dart                   |                                 |
