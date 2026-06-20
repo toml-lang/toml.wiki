@@ -26,8 +26,8 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C#           | https://github.com/renestein/RStein.TOML_P            |                                 |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                 |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
-| C++          | https://github.com/ToruNiina/toml11                   |                                 |
 | C++          | https://github.com/stephenberry/glaze                 |
+| C++          | https://github.com/ToruNiina/toml11                   |                                 |
 | C++/Qt       | https://github.com/erbsland-dev/erbsland-qt-toml      |                                 |
 | CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
 | Dart         | https://github.com/just95/toml.dart                   |                                 |
@@ -59,6 +59,8 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/python-poetry/tomlkit              |                                 |
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                 |
+| Rust         | https://github.com/EmbarkStudios/toml-span            |                                 |
+| Rust         | https://github.com/exrok/toml-spanner                 |                                 |
 | Rust         | https://github.com/toml-rs/toml                       | contains `toml` and `toml_edit` |
 | Scala        | https://github.com/edadma/toml                        |                                 |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                 |
