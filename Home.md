@@ -34,6 +34,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Delphi       | https://github.com/SilenceCCF/DelphiTOML              |                                 |
 | Emacs Lisp   | https://github.com/gongo/emacs-toml                   |                                 |
 | Go           | https://github.com/BurntSushi/toml                    |                                 |
+| Go           | https://github.com/pelletier/go-toml                  |                                 |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                 |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
@@ -87,7 +88,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Erlang       | https://github.com/filmor/tomerl                      |                                 |
 | Fortran      | https://github.com/toml-f/toml-f                      |                                 |
 | Gleam        | https://github.com/lpil/tom                           |                                 |
-| Go           | https://github.com/pelletier/go-toml                  |                                 |
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
