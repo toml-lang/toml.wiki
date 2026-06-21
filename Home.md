@@ -152,38 +152,35 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Raku           | https://github.com/atweiden/config-toml         |       |
 | Scala          | https://github.com/jvican/stoml                 |       |
 
-Validators
-----------
+Validation tools
+----------------
 
-| Language   | Repo                                                     | Notes |
-| --------   | ----                                                     | ----- |
-| C#         | https://github.com/xoofx/Tomlyn                          |       |
-| Go         | https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |       |
-| Haskell    | https://github.com/vmchale/tomlcheck                     |       |
-| JavaScript | https://github.com/ota-meshi/eslint-plugin-toml          |       |
-| PHP        | https://php-collective.github.io/toml/                   |       |
-| Python     | https://github.com/yaegassy/toml-lint                    |       |
-| Rust       | https://taplo.tamasfe.dev                                |       |
-| Rust       | https://tombi-toml.github.io/tombi/                      |       |
+| Tool               | Notes                           |  Repo                                                     |
+| ----               | -----                           |  ----                                                     |
+| tomlv              | CLI syntax checker              |  https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |
+| eslint-plugin-toml | ESLint plugin                   |  https://github.com/ota-meshi/eslint-plugin-toml          |
+| toml-lint          | tree-sitter parser              |  https://github.com/yaegassy/toml-lint                    |
+| Taplo              | CLI, Language Server (TOML 1.0) |  https://taplo.tamasfe.dev                                |
+| Tombi              | CLI, Language Server (TOML 1.1) |  https://tombi-toml.github.io/tombi/                      |
 
 Converters
 ----------
 
-| Tool               | Repo                                         | Notes                                           |
-| ----               | -----                                        | -----                                           |
-| json2toml          | https://github.com/KenanY/json2toml          | from JSON                                       |
-| jsontoml, tomljson | https://github.com/pelletier/go-toml         | to/from JSON                                    |
-| remarshal          | https://github.com/dbohdan/remarshal         | between CBOR, JSON, MessagePack, TOML, and YAML |
-| lml                | https://github.com/mosteo/lml_ada            | from JSON, TOML to JSON, TOML, YAML             |
-| shale              | https://github.com/kgiszczak/shale           | between JSON, YAML, TOML, CSV or XML            |
-| toml2nt, nt2toml   | https://github.com/AndydeCleyre/nestedtextto | between NestedText and JSON, YAML, or TOML      |
-| yj                 | https://github.com/sclevine/yj               | between YAML, TOML, JSON, and HCL               |
+| Tool               | Notes                                           | Repo                                         |
+| ----               | -----                                           | -----                                        |
+| json2toml          | from JSON                                       | https://github.com/KenanY/json2toml          |
+| jsontoml, tomljson | to/from JSON                                    | https://github.com/pelletier/go-toml         |
+| remarshal          | between CBOR, JSON, MessagePack, TOML, and YAML | https://github.com/dbohdan/remarshal         |
+| lml                | from JSON, TOML to JSON, TOML, YAML             | https://github.com/mosteo/lml_ada            |
+| shale              | between JSON, YAML, TOML, CSV or XML            | https://github.com/kgiszczak/shale           |
+| toml2nt, nt2toml   | between NestedText and JSON, YAML, or TOML      | https://github.com/AndydeCleyre/nestedtextto |
+| yj                 | between YAML, TOML, JSON, and HCL               | https://github.com/sclevine/yj               |
 
 Formatters
 ----------
 
-| Tool          | Notes                     | Repo                                            |
-| ----          | ----                      | ----                                            |
-| ESLint plugin |                           | https://github.com/ota-meshi/eslint-plugin-toml |
-| Taplo         | CLI formatter, converter  | https://taplo.tamasfe.dev                       |
-| Tombi         | CLI, Language Server      | https://tombi-toml.github.io/tombi/             |
+| Tool               | Notes                               | Repo                                            |
+| ----               | ----                                | ----                                            |
+| eslint-plugin-toml | ESLint Plugin                       | https://github.com/ota-meshi/eslint-plugin-toml |
+| Taplo              | CLI, Language Server (TOML 1.0)     | https://taplo.tamasfe.dev                       |
+| Tombi              | CLI, Language Server (TOML 1.1)     | https://tombi-toml.github.io/tombi/             |
