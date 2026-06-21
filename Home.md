@@ -155,13 +155,15 @@ See [Old](Old) for a list of old unmaintained implementations.
 Validation tools
 ----------------
 
-| Tool               | Notes                           |  Repo                                                     |
-| ----               | -----                           |  ----                                                     |
-| eslint-plugin-toml | ESLint plugin                   |  https://github.com/ota-meshi/eslint-plugin-toml          |
-| Taplo              | CLI, Language Server (TOML 1.0) |  https://taplo.tamasfe.dev                                |
-| Tombi              | CLI, Language Server (TOML 1.1) |  https://tombi-toml.github.io/tombi/                      |
-| toml-lint          | tree-sitter parser              |  https://github.com/yaegassy/toml-lint                    |
-| tomlv              | CLI syntax checker              |  https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |
+| Tool               | Notes                                        | Repo                                                     |
+| ----               | -----                                        | ----                                                     |
+| eslint-plugin-toml | ESLint plugin                                | https://github.com/ota-meshi/eslint-plugin-toml          |
+| Taplo              | JSON schema validation, CLI, Language Server | https://taplo.tamasfe.dev                                |
+| Tombi              | JSON schema validation, CLI, Language Server | https://tombi-toml.github.io/tombi/                      |
+| toml-lint          | tree-sitter parser                           | https://github.com/yaegassy/toml-lint                    |
+| toml-schema        | TOML-based schema language                   | https://github.com/brunoborges/toml-schema               |
+| toml-schema        | TOML-based schema language                   | https://github.com/udifuchs/toml-schema                  |
+| tomlv              | CLI syntax checker                           | https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |
 
 Converters
 ----------
@@ -179,8 +181,8 @@ Converters
 Formatters
 ----------
 
-| Tool               | Notes                               | Repo                                            |
-| ----               | ----                                | ----                                            |
-| eslint-plugin-toml | ESLint Plugin                       | https://github.com/ota-meshi/eslint-plugin-toml |
-| Taplo              | CLI, Language Server (TOML 1.0)     | https://taplo.tamasfe.dev                       |
-| Tombi              | CLI, Language Server (TOML 1.1)     | https://tombi-toml.github.io/tombi/             |
+| Tool               | Notes                                        | Repo                                            |
+| ----               | ----                                         | ----                                            |
+| eslint-plugin-toml | ESLint Plugin                                | https://github.com/ota-meshi/eslint-plugin-toml |
+| Taplo              | CLI, Language Server, JSON schema validation | https://taplo.tamasfe.dev                       |
+| Tombi              | CLI, Language Server, JSON schema validation | https://tombi-toml.github.io/tombi/             |
