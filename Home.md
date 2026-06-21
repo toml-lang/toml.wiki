@@ -2,17 +2,15 @@ Welcome to the official TOML wiki! This is a space for the community to catalog 
 
 Rules
 -----
-
 - Be careful when editing this document. It's a valuable resource, so proofread your work and make sure it's right.
 - Listings are alphabetical, please add your project in the correct order.
-- If you want to add a new category or otherwise make a big change, please open an issue on this repository to discuss it first.
 - Keep being your awesome self!
 
 Implementations
 ---------------
+Feel free to add your implementation to this list! Please note the highest TOML version tag that your parser supports in your README.
 
-If you have an implementation, add it to this list!
-Please note the highest TOML version tag that your parser supports in your README.
+The TOML project maintains a language agnostic test suite at [toml-test]. It's recommended to add an integration for this.
 
 See [Old](Old) for a list of old unmaintained implementations.
 
@@ -26,7 +24,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C#           | https://github.com/renestein/RStein.TOML_P            |                                 |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                 |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
-| C++          | https://github.com/stephenberry/glaze                 |
+| C++          | https://github.com/stephenberry/glaze                 |                                 |
 | C++          | https://github.com/ToruNiina/toml11                   |                                 |
 | C++/Qt       | https://github.com/erbsland-dev/erbsland-qt-toml      |                                 |
 | CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
@@ -124,11 +122,12 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                 |
 | Zig          | https://github.com/edqx/microwave                     |                                 |
 
+[toml-test]:    https://github.com/toml-lang/toml-test
 [toml11]:       https://github.com/ToruNiina/toml11
 [tomlc17]:      https://github.com/cktan/tomlc17
 [tomlc99]:      https://github.com/cktan/tomlc99
 [tomlplusplus]: https://github.com/marzer/tomlplusplus
-[tomllib]:      https://docs.python.org/3.11/library/tomllib.html
+[tomllib]:      https://docs.python.org/dev/library/tomllib.html
 [toml_edit]:    https://github.com/toml-rs/toml/tree/main/crates/toml_edit
 [toml_rs]:      https://github.com/toml-rs/toml
 
@@ -166,11 +165,6 @@ Validators
 | Python     | https://github.com/yaegassy/toml-lint                    |       |
 | Rust       | https://taplo.tamasfe.dev                                |       |
 | Rust       | https://tombi-toml.github.io/tombi/                      |       |
-
-Test suite
-----------
-
-- Language agnostic test suite - https://github.com/toml-lang/toml-test
 
 Converters
 ----------
