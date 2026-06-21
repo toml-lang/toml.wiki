@@ -157,11 +157,11 @@ Validation tools
 
 | Tool               | Notes                           |  Repo                                                     |
 | ----               | -----                           |  ----                                                     |
-| tomlv              | CLI syntax checker              |  https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |
 | eslint-plugin-toml | ESLint plugin                   |  https://github.com/ota-meshi/eslint-plugin-toml          |
-| toml-lint          | tree-sitter parser              |  https://github.com/yaegassy/toml-lint                    |
 | Taplo              | CLI, Language Server (TOML 1.0) |  https://taplo.tamasfe.dev                                |
 | Tombi              | CLI, Language Server (TOML 1.1) |  https://tombi-toml.github.io/tombi/                      |
+| toml-lint          | tree-sitter parser              |  https://github.com/yaegassy/toml-lint                    |
+| tomlv              | CLI syntax checker              |  https://github.com/BurntSushi/toml/tree/master/cmd/tomlv |
 
 Converters
 ----------
@@ -170,8 +170,8 @@ Converters
 | ----               | -----                                           | -----                                        |
 | json2toml          | from JSON                                       | https://github.com/KenanY/json2toml          |
 | jsontoml, tomljson | to/from JSON                                    | https://github.com/pelletier/go-toml         |
-| remarshal          | between CBOR, JSON, MessagePack, TOML, and YAML | https://github.com/dbohdan/remarshal         |
 | lml                | from JSON, TOML to JSON, TOML, YAML             | https://github.com/mosteo/lml_ada            |
+| remarshal          | between CBOR, JSON, MessagePack, TOML, and YAML | https://github.com/dbohdan/remarshal         |
 | shale              | between JSON, YAML, TOML, CSV or XML            | https://github.com/kgiszczak/shale           |
 | toml2nt, nt2toml   | between NestedText and JSON, YAML, or TOML      | https://github.com/AndydeCleyre/nestedtextto |
 | yj                 | between YAML, TOML, JSON, and HCL               | https://github.com/sclevine/yj               |
