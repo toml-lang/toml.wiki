@@ -72,7 +72,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Language     | Repo                                                  | Notes                           |
 | --------     | ----                                                  | -----                           |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                 |
-| C#           | https://github.com/dezhidki/Tommy                     |                                 |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                 |
 | C++          | https://github.com/marzer/tomlplusplus                |                                 |
 | C++          | https://github.com/nullptr-0/toml                     |                                 |
