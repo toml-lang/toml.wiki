@@ -6,6 +6,6 @@ Home
   - [TOML 1.0](#toml-10)
   - [TOML 0.5](#toml-05)
   - [TOML 0.4](#toml-04)
-- [**Validators**](#validation-tools)
+- [**Validation tools**](#validation-tools)
 - [**Converters**](#converters)
 - [**Formatters**](#formatters)
