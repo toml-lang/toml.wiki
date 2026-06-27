@@ -48,6 +48,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                 |
 | MoonBit      | https://github.com/moonbit-community/toml-parser      |                                 |
 | mruby        | https://github.com/Asmod4n/mruby-toml                 | binding of [toml11]             |
+| Nim          | https://github.com/status-im/nim-toml-serialization   |                                 |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                 |
 | Odin         | https://github.com/Up05/toml_parser                   |                                 |
 | PHP          | https://github.com/PetalBranch/toml                   |                                 |
@@ -99,7 +100,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | MATLAB       | https://github.com/g-s-k/matlab-toml                  |                                 |
 | Mojo         | https://github.com/databooth/mojo-toml                |                                 |
 | Mojo         | https://github.com/forfudan/decimo/tree/main/src/decimo/toml|                           |
-| Nim          | https://github.com/status-im/nim-toml-serialization   |                                 |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]             |
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                 |
 | Pascal       | https://github.com/ikelaiah/toml-fp                   |                                 |
