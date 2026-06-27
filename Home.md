@@ -60,6 +60,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/python-poetry/tomlkit              |                                 |
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                 |
+| Rust         | https://github.com/alacritty/alacritty                | OpenGL terminal emulator        |
 | Rust         | https://github.com/EmbarkStudios/toml-span            |                                 |
 | Rust         | https://github.com/exrok/toml-spanner                 |                                 |
 | Rust         | https://github.com/toml-rs/toml                       | contains `toml` and `toml_edit` |
