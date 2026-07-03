@@ -36,6 +36,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Go           | https://github.com/pelletier/go-toml                  |                                 |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                 |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
+| Haxe         | https://github.com/Paopun20/Toml.hx                   |                                 |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                 |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                 |
