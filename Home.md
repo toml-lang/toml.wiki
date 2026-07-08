@@ -45,6 +45,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | JavaScript   | https://github.com/DecimalTurn/toml-patch             |                                 |
 | JavaScript   | https://github.com/ota-meshi/toml-eslint-parser       |                                 |
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                 |
+| JavaScript   | https://github.com/sunnyadn/js-toml                   |                                 |
 | Julia        | https://docs.julialang.org/en/v1/stdlib/TOML/         |                                 |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                 |
 | MoonBit      | https://github.com/moonbit-community/toml-parser      |                                 |
@@ -91,7 +92,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
 | Java         | https://github.com/tomlj/tomlj                        |                                 |
-| JavaScript   | https://github.com/sunnyadn/js-toml                   |                                 |
 | JavaScript   | https://jsr.io/@std/toml                              |                                 |
 | Kotlin       | https://github.com/orchestr7/ktoml                    |                                 |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                 |
