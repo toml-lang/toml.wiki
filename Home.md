@@ -30,8 +30,8 @@ See [Old](Old) for a list of old unmaintained implementations.
 | CFML         | https://github.com/JamoCA/cfTOML                      |                                 |
 | Dart         | https://github.com/just95/toml.dart                   |                                 |
 | Delphi       | https://github.com/SilenceCCF/DelphiTOML              |                                 |
+| Eiffel       | https://github.com/samedit66/tomelle                  |                                 |
 | Emacs Lisp   | https://github.com/gongo/emacs-toml                   |                                 |
-| Eiffel       | https://github.com/samedit66/tomelle                  |                                 |                                               
 | Fortran      | https://github.com/toml-f/toml-f                      |                                 |
 | Go           | https://github.com/BurntSushi/toml                    |                                 |
 | Go           | https://github.com/pelletier/go-toml                  |                                 |
