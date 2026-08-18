@@ -54,6 +54,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                 |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                 |
 | Odin         | https://github.com/Up05/toml_parser                   |                                 |
+| Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc17]            |
 | PHP          | https://github.com/PetalBranch/toml                   |                                 |
 | PHP          | https://github.com/php-collective/toml                |                                 |
 | PHP          | https://github.com/vanodevium/toml                    |                                 |
