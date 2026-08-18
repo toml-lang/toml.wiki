@@ -148,13 +148,13 @@ See [Old](Old) for a list of old unmaintained implementations.
 
 ### TOML 0.4
 
-| Language       | Repo                                            | Notes |
-| --------       | ----                                            | ----- |
-| CHICKEN Scheme | https://github.com/caolan/chicken-toml          |       |
-| Clojure        | https://github.com/lantiga/clj-toml             |       |
-| LabVIEW        | https://github.com/erdosmiller/lv-toml          |       |
-| Raku           | https://github.com/atweiden/config-toml         |       |
-| Scala          | https://github.com/jvican/stoml                 |       |
+| Language       | Repo                                                  | Notes |
+| --------       | ----                                                  | ----- |
+| CHICKEN Scheme | https://github.com/caolan/chicken-toml                |       |
+| Clojure        | https://github.com/lantiga/clj-toml                   |       |
+| LabVIEW        | https://github.com/erdosmiller/lv-toml                |       |
+| Raku           | https://github.com/raku-community-modules/Config-TOML |       |
+| Scala          | https://github.com/jvican/stoml                       |       |
 
 Validation tools
 ----------------
