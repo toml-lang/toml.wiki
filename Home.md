@@ -14,6 +14,8 @@ The TOML project maintains a language agnostic test suite at [toml-test]. It's r
 
 See [Old](Old) for a list of old unmaintained implementations.
 
+**Projects on this list have not been carefully vetted by the TOML project, and anyone can edit this wiki.** The usual due diligence to importing dependencies applies.
+
 ### TOML 1.1
 
 | Language     | Repo                                                  | Notes                           |
