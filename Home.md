@@ -38,6 +38,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Go           | https://github.com/BurntSushi/toml                    |                                 |
 | Go           | https://github.com/pelletier/go-toml                  |                                 |
 | Grain        | https://github.com/spotandjake/Grain-Toml             |                                 |
+| Gren         | https://github.com/gilramir/gren-toml                 |                                 |
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
 | Haxe         | https://github.com/Paopun20/Toml.hx                   |                                 |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
