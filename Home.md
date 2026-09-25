@@ -42,6 +42,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
 | Haxe         | https://github.com/Paopun20/Toml.hx                   |                                 |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
+| Java         | https://github.com/tomlj/tomlj                        |                                 |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                 |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                 |
 | Java         | https://github.com/WasabiThumb/jtoml                  | contains `jtoml-kotlin`         |
@@ -96,7 +97,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
-| Java         | https://github.com/tomlj/tomlj                        |                                 |
 | JavaScript   | https://jsr.io/@std/toml                              |                                 |
 | Kotlin       | https://github.com/orchestr7/ktoml                    |                                 |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                 |
