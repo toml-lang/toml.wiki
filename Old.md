@@ -9,7 +9,7 @@ Only add things here if:
 There is a bit of a vague heuristic to this, but generally the main list should
 only list implementations that are useful to use today. If a language only has
 an old TOML 0.4 implementation then that's better than no TOML implementation,
-but if there's a newer implementation than the old one is typically not very
+but if there's a newer implementation then the old one is typically not very
 useful.
 
 ### TOML 1.0
