@@ -66,7 +66,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/hukkin/tomli                       | included in Python as [tomllib] |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]            |
 | Python       | https://github.com/python-poetry/tomlkit              |                                 |
-| Python       | https://github.com/tomlclass/tomlclass                | lossless editing + typed config |
+| Python       | https://github.com/tomlclass/tomlclass                |                                 |
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
 | Ruby         | https://github.com/emancu/toml-rb                     |                                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                 |
