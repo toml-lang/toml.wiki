@@ -69,6 +69,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/tomlclass/tomlclass                |                                 |
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
 | Ruby         | https://github.com/emancu/toml-rb                     |                                 |
+| Ruby         | https://github.com/fbernier/tomlrb                    |                                 |
 | Ruby         | https://github.com/mame/perfect_toml                  |                                 |
 | Rust         | https://github.com/EmbarkStudios/toml-span            |                                 |
 | Rust         | https://github.com/exrok/toml-spanner                 |                                 |
@@ -118,7 +119,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]       |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                 |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                 |
-| Ruby         | https://github.com/fbernier/tomlrb                    |                                 |
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]            |
 | SML          | https://github.com/minoki/sml-toml                    |                                 |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]       |
