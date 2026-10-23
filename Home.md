@@ -66,6 +66,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Python       | https://github.com/hukkin/tomli                       | included in Python as [tomllib] |
 | Python       | https://github.com/lava-sh/toml-rs                    | binding of [toml_rs]            |
 | Python       | https://github.com/python-poetry/tomlkit              |                                 |
+| Python       | https://github.com/samuelcolvin/rtoml                 |                                 |
 | Python       | https://github.com/tomlclass/tomlclass                |                                 |
 | Ring         | https://github.com/ysdragon/toml                      | binding of [tomlc17]            |
 | Ruby         | https://github.com/emancu/toml-rb                     |                                 |
@@ -111,11 +112,9 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]             |
 | OCaml        | https://github.com/dmbaturin/otoml                    |                                 |
 | Pascal       | https://github.com/ikelaiah/toml-fp                   |                                 |
-| Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc99]            |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                 |
 | PowerShell   | https://github.com/jborean93/PSToml                   |                                 |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]       |
-| Python       | https://github.com/samuelcolvin/rtoml                 |                                 |
 | R            | https://github.com/eddelbuettel/rcpptoml              | binding of [tomlplusplus]       |
 | Racket       | https://github.com/toml-racket/toml-racket            |                                 |
 | Raku         | https://github.com/tony-o/raku-toml                   |                                 |
