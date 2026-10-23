@@ -99,7 +99,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
-| JavaScript   | https://jsr.io/@std/toml                              |                                 |
 | Kotlin       | https://github.com/orchestr7/ktoml                    |                                 |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                 |
 | Kotlin       | https://github.com/valderman/4koma                    |                                 |

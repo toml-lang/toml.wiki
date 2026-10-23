@@ -19,8 +19,9 @@ useful.
 | C          | https://github.com/cktan/tomlc99       |       |
 | C#         | https://github.com/dezhidki/Tommy      |       |
 | Go         | https://github.com/komkom/toml         |       |
-| JavaScript | https://github.com/huan231/toml-nodejs |       |
 | JavaScript | https://github.com/LongTengDao/j-toml  |       |
+| JavaScript | https://github.com/huan231/toml-nodejs |       |
+| JavaScript | https://jsr.io/@std/toml               |       |
 | Julia      | https://github.com/JuliaLang/TOML.jl   | included in Julia stdlib since 1.6 |
 | Zig        | https://codeberg.org/Egoist/toml-zig   |       |
 
