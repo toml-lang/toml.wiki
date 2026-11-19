@@ -28,6 +28,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
 | C++          | https://github.com/julixian/tomlkit11                 | C++11 header-only               |
 | C++          | https://github.com/julixian/tomlkitpp                 | C++23 module                    |
+| C++          | https://github.com/marzer/tomlplusplus                |                                 |
 | C++          | https://github.com/stephenberry/glaze                 |                                 |
 | C++          | https://github.com/ToruNiina/toml11                   |                                 |
 | C++/Qt       | https://github.com/erbsland-dev/erbsland-qt-toml      |                                 |
@@ -88,7 +89,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | --------     | ----                                                  | -----                           |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                 |
 | C#           | https://github.com/SamboyCoding/Tomlet                |                                 |
-| C++          | https://github.com/marzer/tomlplusplus                |                                 |
 | C++          | https://github.com/nullptr-0/toml                     |                                 |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                 |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                 |
