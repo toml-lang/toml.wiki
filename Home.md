@@ -26,8 +26,8 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C#           | https://github.com/renestein/RStein.TOML_P            |                                 |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                 |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
-| C++          | https://github.com/julixian/tomlkit11                 | C++11 header-only               |
-| C++          | https://github.com/julixian/tomlkitpp                 | C++23 module                    |
+| C++          | https://github.com/julixian/tomlkit11                 |                                 |
+| C++          | https://github.com/julixian/tomlkitpp                 |                                 |
 | C++          | https://github.com/marzer/tomlplusplus                |                                 |
 | C++          | https://github.com/stephenberry/glaze                 |                                 |
 | C++          | https://github.com/ToruNiina/toml11                   |                                 |
