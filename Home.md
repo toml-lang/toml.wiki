@@ -45,9 +45,9 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Haskell      | https://github.com/glguy/toml-parser                  |                                 |
 | Haxe         | https://github.com/Paopun20/Toml.hx                   |                                 |
 | Jai          | https://github.com/sjorsdonkers/toml-jai              |                                 |
-| Java         | https://github.com/tomlj/tomlj                        |                                 |
 | Java         | https://github.com/FasterXML/jackson-dataformats-text |                                 |
 | Java         | https://github.com/TheElectronWill/Night-Config       |                                 |
+| Java         | https://github.com/tomlj/tomlj                        |                                 |
 | Java         | https://github.com/WasabiThumb/jtoml                  | contains `jtoml-kotlin`         |
 | JavaScript   | https://github.com/BinaryMuse/toml-node               |                                 |
 | JavaScript   | https://github.com/DecimalTurn/toml-patch             |                                 |
@@ -55,12 +55,15 @@ See [Old](Old) for a list of old unmaintained implementations.
 | JavaScript   | https://github.com/squirrelchat/smol-toml             |                                 |
 | JavaScript   | https://github.com/sunnyadn/js-toml                   |                                 |
 | Julia        | https://docs.julialang.org/en/v1/stdlib/TOML/         |                                 |
+| Kotlin       | https://github.com/orchestr7/ktoml                    |                                 |
 | Lua          | https://github.com/FourierTransformer/tinytoml        |                                 |
 | MoonBit      | https://github.com/moonbit-community/toml-parser      |                                 |
 | mruby        | https://github.com/Asmod4n/mruby-toml                 | binding of [toml11]             |
 | Nim          | https://github.com/status-im/nim-toml-serialization   |                                 |
+| OCaml        | https://github.com/dmbaturin/otoml                    |                                 |
 | OCaml        | https://tangled.org/anil.recoil.org/ocaml-tomlt       |                                 |
 | Odin         | https://github.com/Up05/toml_parser                   |                                 |
+| Pascal       | https://github.com/ikelaiah/toml-fp                   |                                 |
 | Perl         | https://github.com/FGasper/p5-TOML-XS                 | binding of [tomlc17]            |
 | PHP          | https://github.com/PetalBranch/toml                   |                                 |
 | PHP          | https://github.com/php-collective/toml                |                                 |
@@ -80,6 +83,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Rust         | https://github.com/toml-rs/toml                       | contains `toml` and `toml_edit` |
 | Scala        | https://github.com/edadma/toml                        |                                 |
 | Swift        | https://github.com/dduan/TOMLDecoder                  |                                 |
+| Swift        | https://github.com/mattt/swift-toml                   | binding of [tomlplusplus]       |
 | Zig          | https://github.com/eneskemalergin/z-toml              |                                 |
 | Zig          | https://github.com/sam701/zig-toml                    |                                 |
 
@@ -103,7 +107,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Guile Scheme | https://github.com/hylophile/guile-toml               |                                 |
 | Haskell      | https://github.com/brandonchinn178/toml-reader        |                                 |
 | Janet        | https://github.com/pyrmont/tomlin                     |                                 |
-| Kotlin       | https://github.com/orchestr7/ktoml                    |                                 |
 | Kotlin       | https://github.com/Peanuuutz/tomlkt                   |                                 |
 | Kotlin       | https://github.com/valderman/4koma                    |                                 |
 | LabVIEW      | https://github.com/JKISoftware/toml-edit-labview      | binding of [toml_edit]          |
@@ -112,8 +115,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Mojo         | https://github.com/databooth/mojo-toml                |                                 |
 | Mojo         | https://github.com/forfudan/decimo/tree/main/src/decimo/toml|                           |
 | Objective-C  | https://github.com/monkeydom/ObjectiveTOML            | binding of [toml11]             |
-| OCaml        | https://github.com/dmbaturin/otoml                    |                                 |
-| Pascal       | https://github.com/ikelaiah/toml-fp                   |                                 |
 | Perl         | https://github.com/sysread/TOML-Tiny                  |                                 |
 | PowerShell   | https://github.com/jborean93/PSToml                   |                                 |
 | Python       | https://github.com/bobfang1992/pytomlpp               | binding of [tomlplusplus]       |
@@ -123,7 +124,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Ruby         | https://github.com/kgiszczak/tomlib                   | binding of [tomlc99]            |
 | SML          | https://github.com/minoki/sml-toml                    |                                 |
 | Swift        | https://github.com/LebJe/TOMLKit                      | binding of [tomlplusplus]       |
-| Swift        | https://github.com/mattt/swift-toml                   | binding of [tomlplusplus]       |
 | V            | https://github.com/vlang/v/tree/master/vlib/toml      |                                 |
 | Xojo         | https://github.com/ktekinay/Xojo-TOML                 |                                 |
 | Zig          | https://github.com/edqx/microwave                     |                                 |
