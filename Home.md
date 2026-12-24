@@ -24,6 +24,7 @@ See [Old](Old) for a list of old unmaintained implementations.
 | C            | https://github.com/cktan/tomlc17                      |                                 |
 | C#           | https://github.com/prozolic/CsToml                    |                                 |
 | C#           | https://github.com/renestein/RStein.TOML_P            |                                 |
+| C#           | https://github.com/SamboyCoding/Tomlet                |                                 |
 | C#           | https://github.com/xoofx/Tomlyn                       |                                 |
 | C++          | https://github.com/cktan/tomlc17                      | binding of [tomlc17]            |
 | C++          | https://github.com/julixian/tomlkit11                 |                                 |
@@ -92,7 +93,6 @@ See [Old](Old) for a list of old unmaintained implementations.
 | Language     | Repo                                                  | Notes                           |
 | --------     | ----                                                  | -----                           |
 | Ada          | https://github.com/pmderodat/ada-toml                 |                                 |
-| C#           | https://github.com/SamboyCoding/Tomlet                |                                 |
 | C++          | https://github.com/nullptr-0/toml                     |                                 |
 | C3           | https://github.com/konimarti/toml.c3l                 |                                 |
 | Chez Scheme  | https://github.com/Yunoinsky/chez-toml                |                                 |
